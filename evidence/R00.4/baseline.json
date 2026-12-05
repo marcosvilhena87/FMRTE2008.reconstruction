@@ -1,0 +1,160 @@
+{
+  "schema": "r00.4/v1",
+  "source_repository": "marcosvilhena87/FMRTE2008",
+  "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
+  "source_tree": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
+  "baseline": "OR00.7",
+  "status": "PARTIAL",
+  "files": [
+    {
+      "path": "FMRTE.exe",
+      "size": 649728,
+      "git_blob_sha1": "2b156045198cc43e6314301a3799ef6d15756a7d",
+      "sha256": null
+    },
+    {
+      "path": "Languages/english.xml",
+      "size": 49817,
+      "git_blob_sha1": "b0824c3895cd0bb4393ec82eb2a150e3692af5bb",
+      "sha256": null
+    },
+    {
+      "path": "Languages/portugues.xml",
+      "size": 50851,
+      "git_blob_sha1": "1e190b3f6695b92e91a701f1b3c59530fda083bc",
+      "sha256": null
+    },
+    {
+      "path": "config.xml",
+      "size": 180,
+      "git_blob_sha1": "0592c3e7f58922f64d6c48205ade2f524d731505",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/470_72401.jpg",
+      "size": 17081,
+      "git_blob_sha1": "72989405383c80087d364140294266e65c16d3d9",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/OptionsButton.png",
+      "size": 4583,
+      "git_blob_sha1": "7d426bfbec0ae7b5d1626dc58e92fd38cf34e431",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/OptionsButtonDown.png",
+      "size": 4359,
+      "git_blob_sha1": "db47ffb71cae3069af34310eb34bd13fb8a77655",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/OptionsButtonHover.png",
+      "size": 4688,
+      "git_blob_sha1": "e6de63aec92e8bf6d8e7bb6caa539622d004dbd3",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/bugReport.png",
+      "size": 4423,
+      "git_blob_sha1": "fe8daaf12be01b8cc5de814c7eb84db46e1e516a",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/currentPerson-Down.png",
+      "size": 3675,
+      "git_blob_sha1": "934a9ff595de58d717ae436e5bc893969dd6d5cc",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/currentPerson-Hover.png",
+      "size": 3650,
+      "git_blob_sha1": "47104c6565858247a921d70df6f12ef1a510c67a",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/currentPerson-Normal.png",
+      "size": 3507,
+      "git_blob_sha1": "5b4d9822aeb691b43d384922cff62615136b9ac6",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/fileclose.png",
+      "size": 1594,
+      "git_blob_sha1": "8acc84d11a0411695db414ff2bc3d6dee4f2b442",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/filecloseHover.png",
+      "size": 4921,
+      "git_blob_sha1": "f9bdf14cc481252004ad606bd4a36d900716d3ac",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/kfm_home.png",
+      "size": 1315,
+      "git_blob_sha1": "fba57b665bb410e20023c3ccde1b03b518023a84",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/minimize.png",
+      "size": 5507,
+      "git_blob_sha1": "b109fb6e5aeb29007da7b7e2cd0f048c2f72691e",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/minimizeHover.png",
+      "size": 5634,
+      "git_blob_sha1": "b59a8df16b03024bc63b6bbe295c93842559e3a4",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/nextNode-Down.png",
+      "size": 3278,
+      "git_blob_sha1": "5c2803f09674f0b7393fd5b9784d72d7da054c33",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/nextNode-Hover.png",
+      "size": 3281,
+      "git_blob_sha1": "df65e206bcde20c046201954a002a76e0ae223d6",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/nextNode.png",
+      "size": 3280,
+      "git_blob_sha1": "dfd62b66f035cfc54267b700138ed9e47c23606b",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/prevNode-Down.png",
+      "size": 3262,
+      "git_blob_sha1": "6ca8d5d101c3d88b19bb99c2ba4af7f26f3dea40",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/prevNode-Hover.png",
+      "size": 3280,
+      "git_blob_sha1": "b3f686228b1450bec531bb9ddd9d7f5581a47664",
+      "sha256": null
+    },
+    {
+      "path": "images/toolbar/prevNode.png",
+      "size": 3284,
+      "git_blob_sha1": "6b643ebdc2b7cb6ed7a2a728c6ce7c476b19c92a",
+      "sha256": null
+    }
+  ],
+  "pe_metadata": {
+    "file": "FMRTE.exe",
+    "decoded_size": 649728,
+    "mz": true,
+    "pe": true,
+    "machine": "0x014c",
+    "format": "PE32",
+    "clr_directory_rva": 8200,
+    "file_version": "1.0.0.5",
+    "product_version": "1.0.0.5"
+  },
+  "limitations": "Git blob IDs are API-reported, SHA-256 pending; version resource not proof of authenticity; no execution or rights approval."
+}
