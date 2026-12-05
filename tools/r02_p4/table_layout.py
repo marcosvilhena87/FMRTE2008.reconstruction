@@ -32,12 +32,17 @@ def layout(data):
     span(len(data),0,24)
     if le(data,0,4)!=0 or data[4:6]!=b"\x02\x00":
         raise Rejected("UNSUPPORTED_TABLE_HEADER")
+    if data[7]!=1:
+        raise Rejected("INVALID_TABLE_RESERVED_BYTE")
     flags=data[6]
     if flags & ~7:
         raise Rejected("UNSUPPORTED_HEAP_FLAGS")
     valid=le(data,8,8)
     if valid >> 45:
         raise Rejected("UNSUPPORTED_METADATA_TABLES")
+    # Pointer tables and edit-and-continue tables are outside this #~ profile.
+    if valid & sum(1<<i for i in (3,5,7,19,22,30,31)):
+        raise Rejected("UNSUPPORTED_TABLE_PROFILE")
     counts={}
     p=24
     for tid in range(45):
