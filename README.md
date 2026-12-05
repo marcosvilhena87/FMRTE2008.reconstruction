@@ -1,0 +1,19 @@
+# FMRTE 2008 Reconstruction
+
+Independent offline reconstruction research project. No affiliation with the original publisher is claimed.
+
+## R00 — Foundation
+Status: IN_PROGRESS (2026-12-05).
+
+Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree/cac57cad924126c40d4a7afdcc79fb1e4ffe22de). Version 1.0.0.5 is documented, not independently verified.
+
+## Scope and gates
+- Offline, read-only research and independently authored implementation; synthetic fixtures only until separately approved.
+- No execution of original FMRTE or fm.exe, live process access, or memory writes.
+- No original binaries, assets, extracted code or third-party materials imported without provenance and applicable rights review.
+- No approved player maps; fail closed for unsupported mappings.
+- Upstream decompilation gates G03/G04/G06 pending, G05 partial, B05/B06 not approved per upstream README. This project does not override these gates.
+- R00 does not authorize target decompilation or execution.
+
+## Documentation
+See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) once published.
