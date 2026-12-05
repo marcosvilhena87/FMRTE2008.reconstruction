@@ -1,0 +1,964 @@
+{
+  "schema": "r01.3/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_COMPLETE_WITH_RESERVATIONS",
+  "authorization": "ADR-0001",
+  "source_repository": "marcosvilhena87/FMRTE2008",
+  "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
+  "baseline": "OR00.7",
+  "evidence_sources": [
+    {
+      "path": "evidence/R00.4/baseline.json",
+      "commit": "848fa072061f065b7ef86f1b25987cdf43fc00a4",
+      "git_blob_sha1": "6d4efc2eef04a51fe156cdb5d863fb38e8383f1a"
+    },
+    {
+      "path": "evidence/R01.1/canonical-inventory.json",
+      "commit": "3b75cf439395877ba106dedf8ee58aa862bdeee7",
+      "git_blob_sha1": "95b18a92283523ca0a63a36eeff5f8f522d1b22f"
+    },
+    {
+      "path": "evidence/R01.2/classification.json",
+      "commit": "a2f897978f5d652c8ea2168e5bd3d57b8b6c3313",
+      "git_blob_sha1": "fb45f9c45e67c24764a51507f79a20c70a13320d"
+    }
+  ],
+  "total_files": 23,
+  "total_bytes": 835178,
+  "coverage": {
+    "common_metadata": 23,
+    "prior_content_metadata": 1,
+    "content_metadata_not_inspected": 22,
+    "confirmed_dependencies": 0
+  },
+  "validation": {
+    "cross_manifest_matches": 23,
+    "unique_ids": 23,
+    "unique_paths": 23,
+    "sha256_format_valid": 23,
+    "git_blob_format_valid": 23,
+    "original_content_accessed": false,
+    "hashes_recomputed": false
+  },
+  "files": [
+    {
+      "id": "ORIG-001",
+      "path": "FMRTE.exe",
+      "bytes": 649728,
+      "git_blob_sha1": "2b156045198cc43e6314301a3799ef6d15756a7d",
+      "sha256": "e7ba25394eb1f69fc73814a4cbe198a45a5681670f7472a07d9ba9f2a0b3fb07",
+      "extension": "exe",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/FMRTE.exe",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "EXECUTABLE",
+        "purpose": "application binary",
+        "purpose_status": "INFERRED_PRIMARY_ROLE",
+        "nature_basis": "R00.4_PE_METADATA",
+        "family": "PRIMARY_APPLICATION",
+        "relevance_documentary": "HIGH",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "PRIOR_STATIC_OBSERVATION_R00_4",
+        "values": {
+          "file": "FMRTE.exe",
+          "decoded_size": 649728,
+          "mz": true,
+          "pe": true,
+          "machine": "0x014c",
+          "format": "PE32",
+          "clr_directory_rva": 8200,
+          "file_version": "1.0.0.5",
+          "product_version": "1.0.0.5"
+        },
+        "unknown": [
+          "CLR runtime version",
+          "assembly identity/version",
+          "target framework",
+          "CorFlags / bitness requirements",
+          "dependencies",
+          "signature validity",
+          "historical authenticity"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-002",
+      "path": "Languages/english.xml",
+      "bytes": 49817,
+      "git_blob_sha1": "b0824c3895cd0bb4393ec82eb2a150e3692af5bb",
+      "sha256": "1b04d77083a38a27c092c01ec50a932c1da494d626924820e87c8e1ba349e98e",
+      "extension": "xml",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/Languages/english.xml",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "LOCALIZATION",
+        "purpose": "English language resource",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "I18N",
+        "relevance_documentary": "HIGH",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual XML validity",
+          "encoding",
+          "root element",
+          "schema",
+          "element counts",
+          "content semantics"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-003",
+      "path": "Languages/portugues.xml",
+      "bytes": 50851,
+      "git_blob_sha1": "1e190b3f6695b92e91a701f1b3c59530fda083bc",
+      "sha256": "af8b536a33d1afb19589469d159ce44b34576124df524c0b454baf10315117aa",
+      "extension": "xml",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/Languages/portugues.xml",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "LOCALIZATION",
+        "purpose": "Portuguese language resource",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "I18N",
+        "relevance_documentary": "HIGH",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual XML validity",
+          "encoding",
+          "root element",
+          "schema",
+          "element counts",
+          "content semantics"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-004",
+      "path": "config.xml",
+      "bytes": 180,
+      "git_blob_sha1": "0592c3e7f58922f64d6c48205ade2f524d731505",
+      "sha256": "48c4d6399a57b77ac9455b63eb7e765e69c9e70d8c5b19aeea7d19dacd664d18",
+      "extension": "xml",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/config.xml",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "CONFIGURATION",
+        "purpose": "configuration resource",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "CONFIG",
+        "relevance_documentary": "HIGH",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual XML validity",
+          "encoding",
+          "root element",
+          "schema",
+          "element counts",
+          "content semantics"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-005",
+      "path": "images/toolbar/470_72401.jpg",
+      "bytes": 17081,
+      "git_blob_sha1": "72989405383c80087d364140294266e65c16d3d9",
+      "sha256": "707ffa72950428d923532df079e56734e4d532cdd6dc0c59c92fa00ffe94f29b",
+      "extension": "jpg",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/470_72401.jpg",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_UNRESOLVED",
+        "purpose": "graphic with numeric filename; specific purpose unknown",
+        "purpose_status": "UNKNOWN",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "UNRESOLVED",
+        "relevance_documentary": "UNDETERMINED",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-006",
+      "path": "images/toolbar/OptionsButton.png",
+      "bytes": 4583,
+      "git_blob_sha1": "7d426bfbec0ae7b5d1626dc58e92fd38cf34e431",
+      "sha256": "e5aa54d32ab6e3f07a47636544f5aa33efdc74a02c598f881d8313996712d93d",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/OptionsButton.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "options button; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "OPTIONS",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-007",
+      "path": "images/toolbar/OptionsButtonDown.png",
+      "bytes": 4359,
+      "git_blob_sha1": "db47ffb71cae3069af34310eb34bd13fb8a77655",
+      "sha256": "434b80bbfbb12b1552318913a4ba548c73c72c6a97d1c3e764b7ecb5a9dd9697",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/OptionsButtonDown.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "options button; down state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "OPTIONS",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-008",
+      "path": "images/toolbar/OptionsButtonHover.png",
+      "bytes": 4688,
+      "git_blob_sha1": "e6de63aec92e8bf6d8e7bb6caa539622d004dbd3",
+      "sha256": "804bb87790b1e6093a047803aae1098c5dc0b07b353f8a8deaca60fe0e332e3a",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/OptionsButtonHover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "options button; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "OPTIONS",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-009",
+      "path": "images/toolbar/bugReport.png",
+      "bytes": 4423,
+      "git_blob_sha1": "fe8daaf12be01b8cc5de814c7eb84db46e1e516a",
+      "sha256": "c9835f44eef14d75ccdcde8478bf2b38cfb107fb056ca42db9098d4ff5999404",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/bugReport.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "bug report control; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "BUG_REPORT",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-010",
+      "path": "images/toolbar/currentPerson-Down.png",
+      "bytes": 3675,
+      "git_blob_sha1": "934a9ff595de58d717ae436e5bc893969dd6d5cc",
+      "sha256": "7a9d290ab54070661f948e61575258c3019b32ff742fe450adfcb107b97b4886",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/currentPerson-Down.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "current person; down state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "CURRENT_PERSON",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-011",
+      "path": "images/toolbar/currentPerson-Hover.png",
+      "bytes": 3650,
+      "git_blob_sha1": "47104c6565858247a921d70df6f12ef1a510c67a",
+      "sha256": "0712d64719bf7c6fa6f41c694c166f28e9c4ce686a60b3ae1917c643117db748",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/currentPerson-Hover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "current person; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "CURRENT_PERSON",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-012",
+      "path": "images/toolbar/currentPerson-Normal.png",
+      "bytes": 3507,
+      "git_blob_sha1": "5b4d9822aeb691b43d384922cff62615136b9ac6",
+      "sha256": "fd871aff5af432430b784006f44a7f1383def74cca275f1ae50706b5d9e5d924",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/currentPerson-Normal.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "current person; normal state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "CURRENT_PERSON",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-013",
+      "path": "images/toolbar/fileclose.png",
+      "bytes": 1594,
+      "git_blob_sha1": "8acc84d11a0411695db414ff2bc3d6dee4f2b442",
+      "sha256": "775bbde00cc52eea4f4ffc64da3f2f6c2d0f9a3d9327b55c89c568560dec13b1",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/fileclose.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "file close; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "FILE_CLOSE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-014",
+      "path": "images/toolbar/filecloseHover.png",
+      "bytes": 4921,
+      "git_blob_sha1": "f9bdf14cc481252004ad606bd4a36d900716d3ac",
+      "sha256": "c8c9cbf44272f86bd074d30450a7041696e2c35f5eff7267115e811910e4356c",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/filecloseHover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "file close; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "FILE_CLOSE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-015",
+      "path": "images/toolbar/kfm_home.png",
+      "bytes": 1315,
+      "git_blob_sha1": "fba57b665bb410e20023c3ccde1b03b518023a84",
+      "sha256": "402b4dd244f8f8a65e9ebf5fd8f351b06c82658371b37043fd07ea2344e87c68",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/kfm_home.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "home-related graphic; specific action unverified",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "HOME",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-016",
+      "path": "images/toolbar/minimize.png",
+      "bytes": 5507,
+      "git_blob_sha1": "b109fb6e5aeb29007da7b7e2cd0f048c2f72691e",
+      "sha256": "948cceaf4ec079ea93838352429b093c5e3ff9b79616e22e6e1cc2c8104e424c",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/minimize.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "minimize; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "MINIMIZE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-017",
+      "path": "images/toolbar/minimizeHover.png",
+      "bytes": 5634,
+      "git_blob_sha1": "b59a8df16b03024bc63b6bbe295c93842559e3a4",
+      "sha256": "6b4079de2f18b017a931b591256822693ef31ac97c7ce06ae71f14d3617678c8",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/minimizeHover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "minimize; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "MINIMIZE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-018",
+      "path": "images/toolbar/nextNode-Down.png",
+      "bytes": 3278,
+      "git_blob_sha1": "5c2803f09674f0b7393fd5b9784d72d7da054c33",
+      "sha256": "60fc7b8b5bc0ea5c651a4f485329102f4ac81e4597fc2af86743418de597c4a6",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/nextNode-Down.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "next node; down state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "NEXT_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-019",
+      "path": "images/toolbar/nextNode-Hover.png",
+      "bytes": 3281,
+      "git_blob_sha1": "df65e206bcde20c046201954a002a76e0ae223d6",
+      "sha256": "79298d9b0209f5b17f3ba6c49f49e7add510b58ee51c8ad01e02de7efc539566",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/nextNode-Hover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "next node; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "NEXT_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-020",
+      "path": "images/toolbar/nextNode.png",
+      "bytes": 3280,
+      "git_blob_sha1": "dfd62b66f035cfc54267b700138ed9e47c23606b",
+      "sha256": "2162517da8840c114d4a48916cfdd3d6ab21d43b652faceaa4f54066d1775408",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/nextNode.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "next node; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "NEXT_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-021",
+      "path": "images/toolbar/prevNode-Down.png",
+      "bytes": 3262,
+      "git_blob_sha1": "6ca8d5d101c3d88b19bb99c2ba4af7f26f3dea40",
+      "sha256": "75b3bd85dd0d1731a29d590ab1ed2e52534d7b7fbe66876fc2e1f72488c93546",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/prevNode-Down.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "previous node; down state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "PREV_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-022",
+      "path": "images/toolbar/prevNode-Hover.png",
+      "bytes": 3280,
+      "git_blob_sha1": "b3f686228b1450bec531bb9ddd9d7f5581a47664",
+      "sha256": "6b0bfecbfe0fbdb91eab4a3e27ee918f392be9fb5969bf6ed9485426c1fa56b8",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/prevNode-Hover.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "previous node; hover state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "PREV_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    },
+    {
+      "id": "ORIG-023",
+      "path": "images/toolbar/prevNode.png",
+      "bytes": 3284,
+      "git_blob_sha1": "6b643ebdc2b7cb6ed7a2a728c6ce7c476b19c92a",
+      "sha256": "5e0fcfa9edb75b7305e1150cead9d566e46651dedb6b50313c8e361ae2eac630",
+      "extension": "png",
+      "source_mode": "100644",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/images/toolbar/prevNode.png",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "sha256_status": "INHERITED_R00_4_NOT_INDEPENDENTLY_RECOMPUTED",
+      "classification": {
+        "category": "GRAPHIC_CONTROL",
+        "purpose": "previous node; unspecified state",
+        "purpose_status": "INFERRED_FROM_PATH_OR_NAME",
+        "nature_basis": "PATH_AND_EXTENSION_ONLY",
+        "family": "PREV_NODE",
+        "relevance_documentary": "MEDIUM",
+        "dependencies_status": "NOT_ESTABLISHED"
+      },
+      "content_metadata": {
+        "status": "NOT_INSPECTED",
+        "values": null,
+        "unknown": [
+          "actual image format",
+          "pixel dimensions",
+          "color model",
+          "transparency",
+          "visual content",
+          "runtime use"
+        ]
+      },
+      "common_unknown": [
+        "original filesystem creation/modification times",
+        "historical authenticity",
+        "rights clearance"
+      ]
+    }
+  ],
+  "restrictions": {
+    "operational_authorization": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Consolidation of existing evidence only. SHA-256 inherited from R00.4, not independently recalculated. Git blob IDs and modes inherited from API evidence; mode 100644 is not runtime permission. PE32 and I386 do not by themselves establish CLR bitness requirements. Unknown metadata is not absent metadata. No functional approval, rights clearance or authenticity claim. R00-L01 through L07 unchanged."
+}
