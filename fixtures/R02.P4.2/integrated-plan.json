@@ -1,0 +1,54 @@
+{
+  "schema": "r02.p4.2/integrated-plan/v1",
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "status": "RECIPES_NOT_MATERIALIZED",
+  "cases": [
+    {
+      "id": "INT-001",
+      "expected": {
+        "outcome": "ACCEPT",
+        "pe_format": "PE32",
+        "section_count": 0,
+        "clr_status": "PRESENT",
+        "table_ids": [
+          0,
+          32,
+          35
+        ],
+        "row_counts": [
+          1,
+          1,
+          1
+        ],
+        "assembly": {
+          "name": "Sample.Assembly",
+          "version": "2.0.0.0"
+        },
+        "assembly_refs": [
+          {
+            "name": "Sample.Library",
+            "version": "3.0.0.0"
+          }
+        ],
+        "native_imports": [],
+        "runtime_use": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "INT-002",
+      "expected": {
+        "outcome": "REJECT",
+        "reason": "UNMAPPED_OR_AMBIGUOUS_RVA"
+      }
+    },
+    {
+      "id": "INT-003",
+      "expected": {
+        "outcome": "REJECT",
+        "reason": "INVALID_METADATA_SIGNATURE"
+      }
+    }
+  ],
+  "execution": "NOT_RUN",
+  "limitations": "Header-only synthetic profile; no executable sections or valid loadable assembly. Expected results derived by source inspection only; no independent oracle verification."
+}
