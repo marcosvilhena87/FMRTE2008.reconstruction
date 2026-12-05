@@ -10,37 +10,37 @@
       "path": "FMRTE.exe",
       "size": 649728,
       "git_blob_sha1": "2b156045198cc43e6314301a3799ef6d15756a7d",
-      "sha256": null
+      "sha256": "e7ba25394eb1f69fc73814a4cbe198a45a5681670f7472a07d9ba9f2a0b3fb07"
     },
     {
       "path": "Languages/english.xml",
       "size": 49817,
       "git_blob_sha1": "b0824c3895cd0bb4393ec82eb2a150e3692af5bb",
-      "sha256": null
+      "sha256": "1b04d77083a38a27c092c01ec50a932c1da494d626924820e87c8e1ba349e98e"
     },
     {
       "path": "Languages/portugues.xml",
       "size": 50851,
       "git_blob_sha1": "1e190b3f6695b92e91a701f1b3c59530fda083bc",
-      "sha256": null
+      "sha256": "af8b536a33d1afb19589469d159ce44b34576124df524c0b454baf10315117aa"
     },
     {
       "path": "config.xml",
       "size": 180,
       "git_blob_sha1": "0592c3e7f58922f64d6c48205ade2f524d731505",
-      "sha256": null
+      "sha256": "48c4d6399a57b77ac9455b63eb7e765e69c9e70d8c5b19aeea7d19dacd664d18"
     },
     {
       "path": "images/toolbar/470_72401.jpg",
       "size": 17081,
       "git_blob_sha1": "72989405383c80087d364140294266e65c16d3d9",
-      "sha256": null
+      "sha256": "707ffa72950428d923532df079e56734e4d532cdd6dc0c59c92fa00ffe94f29b"
     },
     {
       "path": "images/toolbar/OptionsButton.png",
       "size": 4583,
       "git_blob_sha1": "7d426bfbec0ae7b5d1626dc58e92fd38cf34e431",
-      "sha256": null
+      "sha256": "e5aa54d32ab6e3f07a47636544f5aa33efdc74a02c598f881d8313996712d93d"
     },
     {
       "path": "images/toolbar/OptionsButtonDown.png",
