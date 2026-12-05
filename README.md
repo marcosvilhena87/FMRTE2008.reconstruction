@@ -3,7 +3,7 @@
 Independent offline reconstruction research project. No affiliation with the original publisher is claimed.
 
 ## R00 — Foundation
-Status: DOCUMENTARY_APPROVED_WITH_RESERVATIONS (2026-12-05). R01 IN_PROGRESS_DOCUMENTARY_ONLY; R01.1–R01.6 COMPLETE_WITH_RESERVATIONS.
+Status: DOCUMENTARY_APPROVED_WITH_RESERVATIONS (2026-12-05). R01 DOCUMENTARY_CLOSED_WITH_RESERVATIONS; R01.1–R01.7 COMPLETE. R02 BLOCKED_PENDING_SEPARATE_AUTHORIZATION.
 
 Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree/cac57cad924126c40d4a7afdcc79fb1e4ffe22de). Version 1.0.0.5 confirmed in PE version resources; historical authenticity and independent cryptographic cross-check remain unresolved.
 
@@ -16,4 +16,4 @@ Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree
 - R00 does not authorize target decompilation or execution.
 
 ## Documentation
-See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) and [R00.6 review](docs/R00.6.md). [R01 inventory](docs/R01.md). Formal owner decision: [ADR-0001](docs/decisions/ADR-0001.md).
+See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) and [R00.6 review](docs/R00.6.md). [R01 inventory](docs/R01.md) and [R01 closure](docs/R01.7.md). Formal owner decision: [ADR-0001](docs/decisions/ADR-0001.md).
