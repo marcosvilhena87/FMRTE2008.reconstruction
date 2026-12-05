@@ -47,8 +47,11 @@ def root(data):
             raise Rejected("STREAM_OVERLAP")
         if size:
             intervals.append((off,off+size))
-    return {"version":version.split(b"\x00",1)[0].decode("ascii","strict"),
-            "streams":streams}
+    try:
+        version_text=version.split(b"\x00",1)[0].decode("ascii","strict")
+    except UnicodeError:
+        raise Rejected("INVALID_METADATA_VERSION") from None
+    return {"version":version_text,"streams":streams}
 
 def inspect(data,image):
     region=directory(data,image,14)
