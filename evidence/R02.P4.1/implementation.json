@@ -1,0 +1,88 @@
+{
+  "schema": "r02.p4.1/v1",
+  "date": "2026-12-05",
+  "status": "COMPLEMENTARY_SOURCE_PREPARED_UNVALIDATED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parents": [
+    {
+      "path": "evidence/R02.P4/implementation.json",
+      "commit": "896a1a764214822ac44636214e441cbe583c3e28",
+      "git_blob_sha1": "f936b2ed1f94830f8150b79eb3d3ee719ccccda1"
+    },
+    {
+      "path": "evidence/R02.P2/environment.json",
+      "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+      "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+    }
+  ],
+  "modules": [
+    {
+      "path": "tools/r02_p4/pe_metadata.py",
+      "commit": "bbb6aa8474b8b5dfdf1585a303d8fb0b25e22ac6",
+      "git_blob_sha1": "e4dc72d0e0eb24c7f2eb0aa87173eaa56cf7d678"
+    },
+    {
+      "path": "tools/r02_p4/clr_metadata.py",
+      "commit": "1ad559bd40cda0bdb9d1c72989fd102a37af4742",
+      "git_blob_sha1": "eb9c238bb4e832a3a191aeb2e891d9b459292df2"
+    },
+    {
+      "path": "tools/r02_p4/declared_imports.py",
+      "commit": "362bf5bdae5dfc75b87a8700d8ca5f1e02bb56ab",
+      "git_blob_sha1": "3b584f7de02758e865bbf264e552dec5497789a9"
+    },
+    {
+      "path": "tools/r02_p4/assembly_tables.py",
+      "commit": "2c754784252823a6c89dc8341d9b9c527230430c",
+      "git_blob_sha1": "359e829e3fa1e104e6c74784dc6a9338796bd0c9"
+    },
+    {
+      "path": "tools/r02_p4/binary_fixtures.py",
+      "commit": "15bf9b939af91e47e8d0d3abd3648589ab3bfe85",
+      "git_blob_sha1": "0262db63d3ae888b2380007d3059dc70aa490b66"
+    },
+    {
+      "path": "tools/r02_p4/rejections.py",
+      "commit": "21a36b5163814965ade07b03a4a23ceeae1e5cec",
+      "git_blob_sha1": "6ec9c94e0daa0f79dad75068a679117b2a06f5fe"
+    }
+  ],
+  "binary_plan": {
+    "path": "fixtures/R02.P4.1/binary-plan.json",
+    "commit": "fbc83f0dce235503b0d962817b8e20d8bb22fe76",
+    "cases": 6,
+    "materialized": 0
+  },
+  "summary": {
+    "new_modules": 6,
+    "total_python_files": 14,
+    "existing_declarative_cases": 22,
+    "new_binary_recipes": 6,
+    "tests_executed": 0,
+    "tools_approved": 0
+  },
+  "limitations": [
+    "No syntax checks, imports or execution; no test results.",
+    "Restricted Assembly/AssemblyRef table profile; other tables rejected, no full CLR identity or blob key validation.",
+    "PE mapping is initial and not fully validated; native imports only descriptor names, no delay imports or thunk decoding.",
+    "No integrated binary fixture spanning PE to CLR tables; recipes return partial buffers, not complete assemblies.",
+    "No enforced allowlist, independent provenance authentication, environmental isolation or approved toolchain.",
+    "R02.P4 remains partial; independent oracle review and materialization pending."
+  ],
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  }
+}
