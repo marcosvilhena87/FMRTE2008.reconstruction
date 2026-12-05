@@ -17,3 +17,6 @@ Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree
 
 ## Documentation
 See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) and [R00.6 review](docs/R00.6.md). [R01 inventory](docs/R01.md) and [R01 closure](docs/R01.7.md). Formal owner decision: [ADR-0001](docs/decisions/ADR-0001.md).
+
+## R02 — Proposed static inspection
+[R02.0 planning protocol](docs/R02.0.md) published; PROPOSED_NOT_AUTHORIZED. R02 remains BLOCKED_PENDING_SEPARATE_AUTHORIZATION; execution NOT_STARTED. ADR-0001 and inherited restrictions remain unchanged.
