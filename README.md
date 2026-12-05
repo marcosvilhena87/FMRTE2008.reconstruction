@@ -3,9 +3,9 @@
 Independent offline reconstruction research project. No affiliation with the original publisher is claimed.
 
 ## R00 — Foundation
-Status: IN_PROGRESS (2026-12-05).
+Status: DOCUMENTARY_REVIEW_COMPLETE; OWNER_APPROVAL_PENDING (2026-12-05). R01 BLOCKED.
 
-Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree/cac57cad924126c40d4a7afdcc79fb1e4ffe22de). Version 1.0.0.5 is documented, not independently verified.
+Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree/cac57cad924126c40d4a7afdcc79fb1e4ffe22de). Version 1.0.0.5 confirmed in PE version resources; historical authenticity and independent cryptographic cross-check remain unresolved.
 
 ## Scope and gates
 - Offline, read-only research and independently authored implementation; synthetic fixtures only until separately approved.
@@ -16,4 +16,4 @@ Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree
 - R00 does not authorize target decompilation or execution.
 
 ## Documentation
-See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) once published.
+See [R00 governance](docs/R00.md) and [reuse inventory](docs/REUSE.md) and [R00.6 review](docs/R00.6.md).
