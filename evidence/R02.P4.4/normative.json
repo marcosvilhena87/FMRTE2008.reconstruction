@@ -1,0 +1,465 @@
+{
+  "schema": "r02.p4.4/normative/v1",
+  "reference": "ECMA-335 sixth edition June 2012, II.22 and II.24.2.6",
+  "url": "https://www.ecma-international.org/wp-content/uploads/ECMA-335_6th_edition_june_2012.pdf",
+  "source_blob": "4503c4a0517dbdbba87624ed2c05183801cb94a7",
+  "method": "Manual transcription of structural column patterns with individual clause mapping; comparison of text tokens only, not parser execution. Individual clauses not all independently retrieved in this session; provisional crosswalk, not exhaustive primary-source verification.",
+  "rows": [
+    {
+      "id": 0,
+      "hex": "0x00",
+      "name": "Module",
+      "clause": "II.22.30",
+      "implementation": "u2 s g g g",
+      "reference_layout": "u2 s g g g",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 1,
+      "hex": "0x01",
+      "name": "TypeRef",
+      "clause": "II.22.38",
+      "implementation": "cResolutionScope s s",
+      "reference_layout": "cResolutionScope s s",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 2,
+      "hex": "0x02",
+      "name": "TypeDef",
+      "clause": "II.22.37",
+      "implementation": "u4 s s cTypeDefOrRef t4 t6",
+      "reference_layout": "u4 s s cTypeDefOrRef t4 t6",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 3,
+      "hex": "0x03",
+      "name": "FieldPtr",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "t4",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 4,
+      "hex": "0x04",
+      "name": "Field",
+      "clause": "II.22.15",
+      "implementation": "u2 s b",
+      "reference_layout": "u2 s b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 5,
+      "hex": "0x05",
+      "name": "MethodPtr",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "t6",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 6,
+      "hex": "0x06",
+      "name": "MethodDef",
+      "clause": "II.22.26",
+      "implementation": "u4 u2 u2 s b t8",
+      "reference_layout": "u4 u2 u2 s b t8",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 7,
+      "hex": "0x07",
+      "name": "ParamPtr",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "t8",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 8,
+      "hex": "0x08",
+      "name": "Param",
+      "clause": "II.22.33",
+      "implementation": "u2 u2 s",
+      "reference_layout": "u2 u2 s",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 9,
+      "hex": "0x09",
+      "name": "InterfaceImpl",
+      "clause": "II.22.23",
+      "implementation": "t2 cTypeDefOrRef",
+      "reference_layout": "t2 cTypeDefOrRef",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 10,
+      "hex": "0x0a",
+      "name": "MemberRef",
+      "clause": "II.22.25",
+      "implementation": "cMemberRefParent s b",
+      "reference_layout": "cMemberRefParent s b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 11,
+      "hex": "0x0b",
+      "name": "Constant",
+      "clause": "II.22.9",
+      "implementation": "u2 cHasConstant b",
+      "reference_layout": "u2 cHasConstant b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 12,
+      "hex": "0x0c",
+      "name": "CustomAttribute",
+      "clause": "II.22.10",
+      "implementation": "cHasCustomAttribute cCustomAttributeType b",
+      "reference_layout": "cHasCustomAttribute cCustomAttributeType b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 13,
+      "hex": "0x0d",
+      "name": "FieldMarshal",
+      "clause": "II.22.17",
+      "implementation": "cHasFieldMarshal b",
+      "reference_layout": "cHasFieldMarshal b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 14,
+      "hex": "0x0e",
+      "name": "DeclSecurity",
+      "clause": "II.22.11",
+      "implementation": "u2 cHasDeclSecurity b",
+      "reference_layout": "u2 cHasDeclSecurity b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 15,
+      "hex": "0x0f",
+      "name": "ClassLayout",
+      "clause": "II.22.8",
+      "implementation": "u2 u4 t2",
+      "reference_layout": "u2 u4 t2",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 16,
+      "hex": "0x10",
+      "name": "FieldLayout",
+      "clause": "II.22.16",
+      "implementation": "u4 t4",
+      "reference_layout": "u4 t4",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 17,
+      "hex": "0x11",
+      "name": "StandAloneSig",
+      "clause": "II.22.36",
+      "implementation": "b",
+      "reference_layout": "b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 18,
+      "hex": "0x12",
+      "name": "EventMap",
+      "clause": "II.22.12",
+      "implementation": "t2 t20",
+      "reference_layout": "t2 t20",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 19,
+      "hex": "0x13",
+      "name": "EventPtr",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "t20",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 20,
+      "hex": "0x14",
+      "name": "Event",
+      "clause": "II.22.13",
+      "implementation": "u2 s cTypeDefOrRef",
+      "reference_layout": "u2 s cTypeDefOrRef",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 21,
+      "hex": "0x15",
+      "name": "PropertyMap",
+      "clause": "II.22.35",
+      "implementation": "t2 t23",
+      "reference_layout": "t2 t23",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 22,
+      "hex": "0x16",
+      "name": "PropertyPtr",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "t23",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 23,
+      "hex": "0x17",
+      "name": "Property",
+      "clause": "II.22.34",
+      "implementation": "u2 s b",
+      "reference_layout": "u2 s b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 24,
+      "hex": "0x18",
+      "name": "MethodSemantics",
+      "clause": "II.22.28",
+      "implementation": "u2 t6 cHasSemantics",
+      "reference_layout": "u2 t6 cHasSemantics",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 25,
+      "hex": "0x19",
+      "name": "MethodImpl",
+      "clause": "II.22.27",
+      "implementation": "t2 cMethodDefOrRef cMethodDefOrRef",
+      "reference_layout": "t2 cMethodDefOrRef cMethodDefOrRef",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 26,
+      "hex": "0x1a",
+      "name": "ModuleRef",
+      "clause": "II.22.31",
+      "implementation": "s",
+      "reference_layout": "s",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 27,
+      "hex": "0x1b",
+      "name": "TypeSpec",
+      "clause": "II.22.39",
+      "implementation": "b",
+      "reference_layout": "b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 28,
+      "hex": "0x1c",
+      "name": "ImplMap",
+      "clause": "II.22.22",
+      "implementation": "u2 cMemberForwarded s t26",
+      "reference_layout": "u2 cMemberForwarded s t26",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 29,
+      "hex": "0x1d",
+      "name": "FieldRVA",
+      "clause": "II.22.18",
+      "implementation": "u4 t4",
+      "reference_layout": "u4 t4",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 30,
+      "hex": "0x1e",
+      "name": "ENCLog",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "u4 u4",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 31,
+      "hex": "0x1f",
+      "name": "ENCMap",
+      "clause": "II.22 / II.24.2.6; no individual normative schema in edition",
+      "implementation": "u4",
+      "reference_layout": null,
+      "review": "EXCLUDED_PROFILE_NO_NORMATIVE_COLUMN_ASSERTION",
+      "semantic_validation": false
+    },
+    {
+      "id": 32,
+      "hex": "0x20",
+      "name": "Assembly",
+      "clause": "II.22.2",
+      "implementation": "u4 u2 u2 u2 u2 u4 b s s",
+      "reference_layout": "u4 u2 u2 u2 u2 u4 b s s",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 33,
+      "hex": "0x21",
+      "name": "AssemblyProcessor",
+      "clause": "II.22.4",
+      "implementation": "u4",
+      "reference_layout": "u4",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 34,
+      "hex": "0x22",
+      "name": "AssemblyOS",
+      "clause": "II.22.3",
+      "implementation": "u4 u4 u4",
+      "reference_layout": "u4 u4 u4",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 35,
+      "hex": "0x23",
+      "name": "AssemblyRef",
+      "clause": "II.22.5",
+      "implementation": "u2 u2 u2 u2 u4 b s s b",
+      "reference_layout": "u2 u2 u2 u2 u4 b s s b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 36,
+      "hex": "0x24",
+      "name": "AssemblyRefProcessor",
+      "clause": "II.22.7",
+      "implementation": "u4 t35",
+      "reference_layout": "u4 t35",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 37,
+      "hex": "0x25",
+      "name": "AssemblyRefOS",
+      "clause": "II.22.6",
+      "implementation": "u4 u4 u4 t35",
+      "reference_layout": "u4 u4 u4 t35",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 38,
+      "hex": "0x26",
+      "name": "File",
+      "clause": "II.22.19",
+      "implementation": "u4 s b",
+      "reference_layout": "u4 s b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 39,
+      "hex": "0x27",
+      "name": "ExportedType",
+      "clause": "II.22.14",
+      "implementation": "u4 u4 s s cImplementation",
+      "reference_layout": "u4 u4 s s cImplementation",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 40,
+      "hex": "0x28",
+      "name": "ManifestResource",
+      "clause": "II.22.24",
+      "implementation": "u4 u4 s cImplementation",
+      "reference_layout": "u4 u4 s cImplementation",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 41,
+      "hex": "0x29",
+      "name": "NestedClass",
+      "clause": "II.22.32",
+      "implementation": "t2 t2",
+      "reference_layout": "t2 t2",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 42,
+      "hex": "0x2a",
+      "name": "GenericParam",
+      "clause": "II.22.20",
+      "implementation": "u2 u2 cTypeOrMethodDef s",
+      "reference_layout": "u2 u2 cTypeOrMethodDef s",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 43,
+      "hex": "0x2b",
+      "name": "MethodSpec",
+      "clause": "II.22.29",
+      "implementation": "cMethodDefOrRef b",
+      "reference_layout": "cMethodDefOrRef b",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    },
+    {
+      "id": 44,
+      "hex": "0x2c",
+      "name": "GenericParamConstraint",
+      "clause": "II.22.21",
+      "implementation": "t42 cTypeDefOrRef",
+      "reference_layout": "t42 cTypeDefOrRef",
+      "review": "DOCUMENTARY_WIDTH_LAYOUT_MATCH",
+      "semantic_validation": false
+    }
+  ],
+  "summary": {
+    "catalogued": 45,
+    "provisional_matches": 38,
+    "excluded": 7
+  },
+  "limitations": "No semantic validation; excluded pointer/ENC layouts not claimed normative. No tests or target access."
+}
