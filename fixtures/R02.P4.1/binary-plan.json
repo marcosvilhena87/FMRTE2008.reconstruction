@@ -1,0 +1,78 @@
+{
+  "schema": "r02.p4.1/binary-plan/v1",
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "status": "RECIPES_NOT_MATERIALIZED",
+  "cases": [
+    {
+      "id": "BIN-PE32-001",
+      "expected": {
+        "format": "PE32",
+        "section_count": 0,
+        "entry_point": 0
+      },
+      "representation": "header only",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-PE64-001",
+      "expected": {
+        "format": "PE32+",
+        "section_count": 0,
+        "entry_point": 0
+      },
+      "representation": "header only",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-CLR-ROOT-001",
+      "expected": {
+        "version": "v0.0",
+        "streams": {
+          "#Strings": [
+            48,
+            16
+          ]
+        }
+      },
+      "representation": "metadata root only",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-TABLES-001",
+      "expected": {
+        "assembly": {
+          "name": "Example.Assembly",
+          "version": "2.0.0.0"
+        },
+        "assembly_refs": [
+          {
+            "name": "Example.Library",
+            "version": "3.0.0.0"
+          }
+        ]
+      },
+      "representation": "separate restricted table and strings buffers",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-IMPORT-001",
+      "expected": {
+        "native_imports": [
+          "example_demo.dll"
+        ],
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "representation": "header with synthetic descriptor and name only",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-NEG-001",
+      "expected": {
+        "reason": "TRUNCATED_DOS_HEADER"
+      },
+      "representation": "two literal bytes",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "limitations": "Expected values not independently verified; partial buffers, not loadable assemblies. No test execution."
+}
