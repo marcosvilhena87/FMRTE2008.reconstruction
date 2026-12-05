@@ -4,7 +4,7 @@
   "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
   "source_tree": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
   "baseline": "OR00.7",
-  "status": "PARTIAL",
+  "status": "COMPLETE",
   "files": [
     {
       "path": "FMRTE.exe",
@@ -136,13 +136,13 @@
       "path": "images/toolbar/prevNode-Hover.png",
       "size": 3280,
       "git_blob_sha1": "b3f686228b1450bec531bb9ddd9d7f5581a47664",
-      "sha256": null
+      "sha256": "6b0bfecbfe0fbdb91eab4a3e27ee918f392be9fb5969bf6ed9485426c1fa56b8"
     },
     {
       "path": "images/toolbar/prevNode.png",
       "size": 3284,
       "git_blob_sha1": "6b643ebdc2b7cb6ed7a2a728c6ce7c476b19c92a",
-      "sha256": null
+      "sha256": "5e0fcfa9edb75b7305e1150cead9d566e46651dedb6b50313c8e361ae2eac630"
     }
   ],
   "pe_metadata": {
@@ -156,5 +156,7 @@
     "file_version": "1.0.0.5",
     "product_version": "1.0.0.5"
   },
-  "limitations": "Git blob IDs are API-reported, SHA-256 pending; version resource not proof of authenticity; no execution or rights approval."
+  "limitations": "Git blob IDs API-reported, not independently recomputed; SHA-256 not cross-checked using second implementation; metadata does not establish authenticity or rights.",
+  "method": "Pinned GitHub base64 bytes; decoded lengths and API-reported blob IDs matched tree; SHA-256 implementation self-tested with abc known vector; PE resource parsed without execution.",
+  "total_bytes": 835178
 }
