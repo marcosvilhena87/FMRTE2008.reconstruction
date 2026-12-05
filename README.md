@@ -3,7 +3,7 @@
 Independent offline reconstruction research project. No affiliation with the original publisher is claimed.
 
 ## R00 — Foundation
-Status: DOCUMENTARY_APPROVED_WITH_RESERVATIONS (2026-12-05). R01 IN_PROGRESS_DOCUMENTARY_ONLY; R01.1–R01.3 COMPLETE_WITH_RESERVATIONS.
+Status: DOCUMENTARY_APPROVED_WITH_RESERVATIONS (2026-12-05). R01 IN_PROGRESS_DOCUMENTARY_ONLY; R01.1–R01.4 COMPLETE_WITH_RESERVATIONS.
 
 Original baseline: [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008/tree/cac57cad924126c40d4a7afdcc79fb1e4ffe22de). Version 1.0.0.5 confirmed in PE version resources; historical authenticity and independent cryptographic cross-check remain unresolved.
 
