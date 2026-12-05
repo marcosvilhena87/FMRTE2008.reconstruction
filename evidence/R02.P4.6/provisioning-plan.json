@@ -1,0 +1,222 @@
+{
+  "schema": "r02.p4.6/v1",
+  "date": "2026-12-05",
+  "status": "PROVISIONING_PLAN_PREPARED_NOT_IMPLEMENTED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parents": [
+    {
+      "path": "evidence/R02.P4.5/readiness.json",
+      "commit": "950fd3603e71d140c07a9800fd9576c8511e74e8",
+      "git_blob_sha1": "1a012047111767358b665b71511fab567732dc41"
+    },
+    {
+      "path": "evidence/R02.P2/environment.json",
+      "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+      "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+    }
+  ],
+  "upstream": {
+    "repository": "marcosvilhena87/FMRTE2008.decompilation",
+    "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+    "references": [
+      {
+        "path": "DC00.2-P/policies/B05.json",
+        "git_blob_sha1": "1436a7a57cf12336c85022023f6a911bec2d1fa4",
+        "operational_start_allowed": false
+      },
+      {
+        "path": "DC00.2-P/policies/B06.json",
+        "git_blob_sha1": "05ce765c725d13ff5f964af7bb45a5b302639246",
+        "operational_start_allowed": false
+      },
+      {
+        "path": "DC00.2-P-C/policies/external-contract.json",
+        "git_blob_sha1": "b73af6dc3335e7083f52b6113ea2bff4dd249a02",
+        "operational_start_allowed": false
+      },
+      {
+        "path": "DC00.2-P-C2/policies/external-adapter.json",
+        "git_blob_sha1": "1d815dadd5c1d11a8712147822376b186b5612c2",
+        "operational_start_allowed": false
+      }
+    ],
+    "reuse": "requirements by reference only; no code, no upstream approval"
+  },
+  "architecture": {
+    "preferred": "dedicated disposable offline VM with independent host-side supervisor",
+    "alternative": "dedicated isolated host only after equivalent evidence review",
+    "status": "PROPOSED_NOT_PROVISIONED",
+    "separation": [
+      "connected acquisition and documentary review",
+      "offline staging with approved artifacts only",
+      "isolated synthetic validation guest",
+      "independent output review after freeze"
+    ],
+    "limits": {
+      "seconds_per_run": 60,
+      "memory_bytes": 536870912,
+      "output_bytes": 16777216,
+      "output_files": 100,
+      "fixture_bytes_per_file": 1048576,
+      "status": "NOT_ENFORCED"
+    }
+  },
+  "roles": [
+    {
+      "role": "owner",
+      "responsibility": "approve scope and readiness decision"
+    },
+    {
+      "role": "provisioner",
+      "responsibility": "prepare environment and artifact inventory"
+    },
+    {
+      "role": "independent_reviewer",
+      "responsibility": "verify evidence independently of runner and provisioner assertions"
+    },
+    {
+      "role": "external_supervisor",
+      "responsibility": "observe policy enforcement and record evidence outside guest"
+    },
+    {
+      "role": "export_reviewer",
+      "responsibility": "review permitted outputs before publication"
+    }
+  ],
+  "roles_assigned": false,
+  "work_packages": [
+    {
+      "id": "PV-01",
+      "blocker": "E01",
+      "env": [
+        "ENV-01"
+      ],
+      "deliverable": "VM/host identity, image digest, inventory and isolation configuration",
+      "acceptance": "independent review of exact environment; no original materials or shared target paths",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-02",
+      "blocker": "E01",
+      "env": [
+        "ENV-02",
+        "ENV-03",
+        "ENV-04"
+      ],
+      "deliverable": "external preventive network, filesystem and process policy evidence",
+      "acceptance": "independent evidence of denial before prohibited effects; approved interpreter distinguished from target execution; synthetic sentinels only in separately approved qualification",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-03",
+      "blocker": "E01",
+      "env": [
+        "ENV-05"
+      ],
+      "deliverable": "supervisor identity, heartbeat, quota, termination and quarantine records",
+      "acceptance": "authenticated external records bound to environment and policy; positive and negative controls under same policy when authorized",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-04",
+      "blocker": "E02",
+      "env": [
+        "ENV-07"
+      ],
+      "deliverable": "artifact acquisition and license inventory",
+      "acceptance": "exact release/build, architecture, source, license text reference, trusted digest or signature evidence and reviewer for every component",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-05",
+      "blocker": "E02",
+      "env": [
+        "ENV-07"
+      ],
+      "deliverable": "complete toolchain lock and native dependency closure",
+      "acceptance": "exact hashes and dependency graph, no unresolved required dependency, independent identity check and admission review",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-06",
+      "blocker": "E01/E02",
+      "env": [
+        "ENV-01",
+        "ENV-02",
+        "ENV-03",
+        "ENV-04",
+        "ENV-05",
+        "ENV-07"
+      ],
+      "deliverable": "independent evidence bundle and owner decision",
+      "acceptance": "all applicable pre-run criteria verified; no automatic GO; E03–E08 separately assessed",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "toolchain_candidates": [
+    {
+      "component": "CPython",
+      "version": "3.13.5 candidate",
+      "required": true
+    },
+    {
+      "component": "hashlib/struct and required native extensions",
+      "version": "matching interpreter build",
+      "required": true
+    },
+    {
+      "component": "GNU sha256sum",
+      "version": "9.7 candidate",
+      "required": true
+    },
+    {
+      "component": "OS image, runtime libraries, supervisor and hypervisor",
+      "version": "TBD",
+      "required": true
+    }
+  ],
+  "lock_status": "NOT_CREATED",
+  "evidence_contract": {
+    "required_fields": [
+      "evidence_id",
+      "environment_id",
+      "policy_digest",
+      "artifact_digest",
+      "producer",
+      "independent_reviewer",
+      "collection_time",
+      "method",
+      "observed_result",
+      "limitations",
+      "verification_status"
+    ],
+    "accepted_status": "VERIFIED_BY_INDEPENDENT_REVIEW",
+    "self_attested_pass_allowed": false,
+    "missing_or_stale_evidence": "NO_GO"
+  },
+  "summary": {
+    "work_packages": 6,
+    "completed": 0,
+    "environment_verified": 0,
+    "tools_approved": 0,
+    "tests_executed": 0
+  },
+  "decision": "NO_GO_SYNTHETIC_EXECUTION",
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Plan only. No host selected, provisioned or inspected; no artifacts acquired, hashes recomputed, licenses reviewed or controls tested. No roles assigned. No original access, no upstream modification or execution. Any environmental qualification activity requires separately recorded scope and applicable prerequisites; no tests authorized here."
+}
