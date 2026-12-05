@@ -2,9 +2,10 @@
 Only Assembly (0x20) and AssemblyRef (0x23) rows supported; other tables reject.
 No method rows, IL, loading, or resolution.
 """
-from .bounds import Rejected, span, read, le
+from .bounds import Rejected, span, read, le, uint
 
 def string_at(heap,i):
+    i=uint(i)
     if i>=len(heap):
         raise Rejected("STRING_INDEX_OUT_OF_BOUNDS")
     end=heap.find(b"\x00",i,min(len(heap),i+1024))
@@ -19,6 +20,8 @@ def inspect(tables,strings):
     span(len(tables),0,24)
     if le(tables,0,4)!=0 or tables[4:6]!=b"\x02\x00":
         raise Rejected("UNSUPPORTED_TABLE_HEADER")
+    if tables[7]!=1:
+        raise Rejected("INVALID_TABLE_RESERVED_BYTE")
     heap_flags=tables[6]
     if heap_flags & ~7:
         raise Rejected("UNSUPPORTED_HEAP_FLAGS")
