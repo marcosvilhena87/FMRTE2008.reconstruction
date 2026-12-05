@@ -1,0 +1,64 @@
+{
+  "schema": "r02.p3/fixture-family/v1",
+  "family": "SYN-ID",
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "target_derived": false,
+  "representation": "declarative models or short literal data; not executable PE/CLR images",
+  "oracle_status": "EXPECTED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "SYN-ID-001",
+      "input": {
+        "encoding": "hex",
+        "bytes": ""
+      },
+      "expected": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "outcome": "ACCEPT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-002",
+      "input": {
+        "encoding": "hex",
+        "bytes": "616263"
+      },
+      "expected": {
+        "size": 3,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "git_blob_sha1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+      },
+      "outcome": "ACCEPT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-003",
+      "input": {
+        "encoding": "hex",
+        "bytes": "616263",
+        "declared_size": 4
+      },
+      "expected": {
+        "reason": "SIZE_MISMATCH"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-004",
+      "input": {
+        "encoding": "hex",
+        "bytes": "616263",
+        "declared_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": {
+        "reason": "HASH_MISMATCH"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    }
+  ]
+}
