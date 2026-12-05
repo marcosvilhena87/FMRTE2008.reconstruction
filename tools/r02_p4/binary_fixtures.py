@@ -47,6 +47,36 @@ def materialize(case_id):
         return pe_header_model(True)
     if case_id=="BIN-CLR-ROOT-001":
         return metadata_root_model()
+    if case_id=="BIN-TABLES-001":
+        return tables_model()
+    if case_id=="BIN-IMPORT-001":
+        return import_model()
     if case_id=="BIN-NEG-001":
         return b"MZ"
     raise Rejected("UNKNOWN_BINARY_FIXTURE")
+
+def tables_model():
+    # Restricted table stream, not a complete assembly.
+    strings=b"\x00Example.Assembly\x00Example.Library\x00"
+    b=bytearray(76)
+    b[4:6]=b"\x02\x00"
+    b[7]=1
+    _put(b,8,(1<<32)|(1<<35),8)
+    _put(b,24,1,4)
+    _put(b,28,1,4)
+    _put(b,32,0x8004,4)
+    _put(b,36,2,2)
+    _put(b,50,1,2)
+    _put(b,54,3,2)
+    _put(b,68,18,2)
+    return bytes(b[:74]),strings
+
+def import_model():
+    # File-backed header region with descriptor/name only, no thunks or code.
+    b=bytearray(pe_header_model())
+    opt=88
+    _put(b,opt+96+8,352,4)
+    _put(b,opt+96+12,40,4)
+    _put(b,364,400,4)
+    b[400:418]=b"example_demo.dll\x00\x00"
+    return bytes(b)
