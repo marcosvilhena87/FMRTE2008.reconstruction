@@ -1,0 +1,143 @@
+{
+  "schema": "r02.p4/v1",
+  "date": "2026-12-05",
+  "status": "PARTIAL_SOURCE_PREPARED_UNVALIDATED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parents": [
+    {
+      "path": "evidence/R02.P2/environment.json",
+      "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+      "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+    },
+    {
+      "path": "evidence/R02.P3/manifest.json",
+      "commit": "4b6842d0305c8391e13c79306f258b62016f2a14",
+      "git_blob_sha1": "ac14c7ade03ee278df3f8f0eafee8d3133160c75"
+    }
+  ],
+  "modules": [
+    {
+      "path": "tools/r02_p4/__init__.py",
+      "commit": "914b2131a47f1747f74e1ee314a12dad94e72e72",
+      "git_blob_sha1": "b50a8eaeee0738fce9c801778dcac8ab8957daca"
+    },
+    {
+      "path": "tools/r02_p4/bounds.py",
+      "commit": "e3e79835628e9bd9fe59b62358398e3bee1133e3",
+      "git_blob_sha1": "7b6633ae56d7c459155057402ad9d25adc82ac99"
+    },
+    {
+      "path": "tools/r02_p4/identity.py",
+      "commit": "bb280bc9423ec2cdf51be21269da01e3c124fc6f",
+      "git_blob_sha1": "626ef7760f9c5f31707deec90ac762a6bd8960a3"
+    },
+    {
+      "path": "tools/r02_p4/pe.py",
+      "commit": "46de91a82f2f09ad5c3059e9763b60f81a109ec4",
+      "git_blob_sha1": "150d57c6f56cd1a3d186d6c19aed04d1283b339a"
+    },
+    {
+      "path": "tools/r02_p4/clr.py",
+      "commit": "c20631e8105dc41fdc1368b42c14ecfecf9a8562",
+      "git_blob_sha1": "16efe86f7996b1a18c22510b6ae033c9109817ce"
+    },
+    {
+      "path": "tools/r02_p4/dependencies.py",
+      "commit": "73cc58c0983e5f302d8082cb779ff7a33d3fb0f8",
+      "git_blob_sha1": "94f84c63882529a1d033f6320217f7dc73396d3c"
+    },
+    {
+      "path": "tools/r02_p4/fixtures.py",
+      "commit": "b7dd364e5e4715a81bd194a95edf083b69beef0a",
+      "git_blob_sha1": "4b6f9000a1fe1151d4fbf75d405616eb5c8ef570"
+    },
+    {
+      "path": "tools/r02_p4/evidence.py",
+      "commit": "90b6dc7e4b2beb4c1ea031f546a7f4a2efba5c93",
+      "git_blob_sha1": "d9ca2e14e7ba5e7c6e964b96741503e12e3f89dd"
+    }
+  ],
+  "case_mapping": [
+    {
+      "family": "SYN-ID",
+      "count": 4,
+      "modules": [
+        "identity.py",
+        "fixtures.py"
+      ],
+      "mode": "literal bytes"
+    },
+    {
+      "family": "SYN-PE",
+      "count": 4,
+      "modules": [
+        "pe.py",
+        "bounds.py",
+        "fixtures.py"
+      ],
+      "mode": "declarative models"
+    },
+    {
+      "family": "SYN-CLR",
+      "count": 4,
+      "modules": [
+        "clr.py",
+        "bounds.py",
+        "fixtures.py"
+      ],
+      "mode": "declarative models"
+    },
+    {
+      "family": "SYN-DEP",
+      "count": 4,
+      "modules": [
+        "dependencies.py",
+        "fixtures.py"
+      ],
+      "mode": "declarative models"
+    },
+    {
+      "family": "SYN-NEG",
+      "count": 6,
+      "modules": [
+        "bounds.py",
+        "pe.py",
+        "fixtures.py"
+      ],
+      "mode": "literal bytes and declarative models"
+    }
+  ],
+  "summary": {
+    "files": 8,
+    "implementation_modules": 7,
+    "case_links": 22,
+    "tests_executed": 0,
+    "tools_approved": 0
+  },
+  "limitations": [
+    "No syntax checks, imports, tests or execution performed; readback only.",
+    "PE byte reader partial; no data directory mapping or full validation.",
+    "CLR byte reader partial; no stream/table decoding or assembly identity extraction.",
+    "Dependency reader declarative only; no binary AssemblyRef or import decoding.",
+    "Fixture router does not materialize complete binary fixtures; origin string is not authenticated provenance; no enforced sandbox or allowlist.",
+    "Public functions do not enforce environmental authorization; validation_start rejects unconditionally, not a security boundary. Do not invoke until prerequisites verified.",
+    "Expected outcomes and failure precedence remain unverified; malformed model types and missing fields may raise ordinary Python exceptions."
+  ],
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "origin": "independently authored; standard library only; no upstream code imported; no original accessed"
+}
