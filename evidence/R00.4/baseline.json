@@ -94,43 +94,43 @@
       "path": "images/toolbar/kfm_home.png",
       "size": 1315,
       "git_blob_sha1": "fba57b665bb410e20023c3ccde1b03b518023a84",
-      "sha256": null
+      "sha256": "402b4dd244f8f8a65e9ebf5fd8f351b06c82658371b37043fd07ea2344e87c68"
     },
     {
       "path": "images/toolbar/minimize.png",
       "size": 5507,
       "git_blob_sha1": "b109fb6e5aeb29007da7b7e2cd0f048c2f72691e",
-      "sha256": null
+      "sha256": "948cceaf4ec079ea93838352429b093c5e3ff9b79616e22e6e1cc2c8104e424c"
     },
     {
       "path": "images/toolbar/minimizeHover.png",
       "size": 5634,
       "git_blob_sha1": "b59a8df16b03024bc63b6bbe295c93842559e3a4",
-      "sha256": null
+      "sha256": "6b4079de2f18b017a931b591256822693ef31ac97c7ce06ae71f14d3617678c8"
     },
     {
       "path": "images/toolbar/nextNode-Down.png",
       "size": 3278,
       "git_blob_sha1": "5c2803f09674f0b7393fd5b9784d72d7da054c33",
-      "sha256": null
+      "sha256": "60fc7b8b5bc0ea5c651a4f485329102f4ac81e4597fc2af86743418de597c4a6"
     },
     {
       "path": "images/toolbar/nextNode-Hover.png",
       "size": 3281,
       "git_blob_sha1": "df65e206bcde20c046201954a002a76e0ae223d6",
-      "sha256": null
+      "sha256": "79298d9b0209f5b17f3ba6c49f49e7add510b58ee51c8ad01e02de7efc539566"
     },
     {
       "path": "images/toolbar/nextNode.png",
       "size": 3280,
       "git_blob_sha1": "dfd62b66f035cfc54267b700138ed9e47c23606b",
-      "sha256": null
+      "sha256": "2162517da8840c114d4a48916cfdd3d6ab21d43b652faceaa4f54066d1775408"
     },
     {
       "path": "images/toolbar/prevNode-Down.png",
       "size": 3262,
       "git_blob_sha1": "6ca8d5d101c3d88b19bb99c2ba4af7f26f3dea40",
-      "sha256": null
+      "sha256": "75b3bd85dd0d1731a29d590ab1ed2e52534d7b7fbe66876fc2e1f72488c93546"
     },
     {
       "path": "images/toolbar/prevNode-Hover.png",
