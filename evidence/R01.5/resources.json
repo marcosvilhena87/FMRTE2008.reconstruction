@@ -1,7 +1,7 @@
 {
   "schema": "r01.5/v1",
   "date": "2026-12-05",
-  "status": "PARTIAL",
+  "status": "DOCUMENTARY_COMPLETE_WITH_RESERVATIONS",
   "authorization": "ADR-0001",
   "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
   "parent": {
@@ -639,7 +639,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3262,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-022",
@@ -659,7 +675,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3280,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-023",
@@ -679,7 +711,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3284,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     }
   ],
   "restrictions": {
@@ -691,5 +739,26 @@
     "G06": "PENDING",
     "B05": "NOT_APPROVED",
     "B06": "NOT_APPROVED"
-  }
+  },
+  "summary": {
+    "files": 20,
+    "total_bytes": 84782,
+    "configuration": 1,
+    "jpeg": 1,
+    "png": 18,
+    "png_dimensions": {
+      "87x24": 3,
+      "22x22": 2,
+      "140x24": 3,
+      "32x32": 4,
+      "24x24": 6
+    },
+    "png_alpha_channels": 18,
+    "png_interlaced": 6,
+    "png_iend_present": 18,
+    "png_family_dimensions_consistent": true,
+    "named_png_families": 8,
+    "identity_matches": 20
+  },
+  "limitations": "Read-only transient memory inspection. Config regex is not XML parser validation. PNG signature/IHDR/chunk bounds and IEND inspected; CRC and pixel decode not performed. JPEG SOF and terminal EOI observed; full decode not performed. Alpha channel presence does not establish actual transparent pixels. No visual content, runtime use, config values or semantics validated; no original assets or configuration values persisted in destination. SHA-256 inherited, not recomputed. ADR-0001 and R00-L01 through L07 preserved."
 }
