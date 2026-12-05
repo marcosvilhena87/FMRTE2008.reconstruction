@@ -1,0 +1,158 @@
+{
+  "schema": "r02.p2/v1",
+  "date": "2026-12-05",
+  "status": "ENVIRONMENT_CONTRACT_DEFINED_PROVISIONING_PENDING",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parent": {
+    "path": "evidence/R02.P1/tools.json",
+    "commit": "dd88e5dce1ec134e1a7582bc3d83359e07b2a971",
+    "git_blob_sha1": "71de345c1835631407c40e9ab59b68c8130da52e"
+  },
+  "upstream": {
+    "repository": "marcosvilhena87/FMRTE2008.decompilation",
+    "references": [
+      {
+        "path": "DC00.2-P/policies/B05.json",
+        "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+        "git_blob_sha1": "1436a7a57cf12336c85022023f6a911bec2d1fa4",
+        "status": "not_provisioned"
+      },
+      {
+        "path": "DC00.2-P/policies/B06.json",
+        "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+        "git_blob_sha1": "05ce765c725d13ff5f964af7bb45a5b302639246",
+        "status": "not_provisioned"
+      },
+      {
+        "path": "DC00.2-P-C/policies/external-contract.json",
+        "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+        "git_blob_sha1": "b73af6dc3335e7083f52b6113ea2bff4dd249a02",
+        "status": "not_provisioned"
+      },
+      {
+        "path": "DC00.2-P-C2/policies/external-adapter.json",
+        "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+        "git_blob_sha1": "1d815dadd5c1d11a8712147822376b186b5612c2",
+        "status": "blocked_not_provisioned"
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "ENV-DOC",
+      "status": "DOCUMENTARY_ONLY",
+      "purpose": "planning and evidence review"
+    },
+    {
+      "id": "ENV-SYN",
+      "status": "NOT_PROVISIONED",
+      "purpose": "independent synthetic fixtures only",
+      "candidate_runtime": "CPython 3.13.5 as reported by R02.P1, not reverified",
+      "initial_dependencies": "stdlib only proposed; exact toolchain and provenance pending"
+    },
+    {
+      "id": "ENV-HIST",
+      "status": "BLOCKED_PENDING_QUALIFICATION",
+      "purpose": "eligible synthetic historical controls only",
+      "historical_versions": {
+        "python": "3.12.14",
+        "jsonschema": "4.25.1",
+        "cryptography": "46.0.3"
+      },
+      "conditions": "rights, source review, exact transitive lock, isolation and scope review; exclude IL-related cases"
+    }
+  ],
+  "dependency_policy": {
+    "status": "NOT_LOCKED",
+    "requirements": [
+      "exact versions and artifact hashes",
+      "transitive dependency inventory",
+      "licenses and provenance review",
+      "offline acquisition staging separated from validation",
+      "no automatic upgrades or installation during validation"
+    ],
+    "historical_versions_are_not_approval": true
+  },
+  "environment_requirements": [
+    {
+      "id": "ENV-01",
+      "requirement": "Independent isolation evidence; no target materials present",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-02",
+      "requirement": "Network denied during tests; no external resolution",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-03",
+      "requirement": "Read-only allowlisted synthetic inputs and tools; confined temporary output",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-04",
+      "requirement": "No target loading, unauthorized child processes or host writes",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-05",
+      "requirement": "Independent monitoring, resource limits and termination on violation",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-06",
+      "requirement": "Fixture provenance, pre/post hashes, positive and negative controls",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-07",
+      "requirement": "Exact toolchain identities, license and transitive lock",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "ENV-08",
+      "requirement": "Deterministic outputs, repeat runs, explicit differences and export review",
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "proposed_synthetic_limits": {
+    "seconds_per_run": 60,
+    "memory_bytes": 536870912,
+    "output_bytes": 16777216,
+    "output_files": 100,
+    "fixture_bytes_per_file": 1048576,
+    "status": "PROPOSED_NOT_ENFORCED"
+  },
+  "run_contract": {
+    "input": "explicit allowlist of independently authored synthetic fixtures only",
+    "output": "aggregate observations, test results, tool identities and limitations; no original material",
+    "stop_conditions": [
+      "unexpected input or provenance",
+      "rights or tool identity unresolved",
+      "missing isolation evidence",
+      "unexpected network, process or write activity",
+      "resource limit exceeded",
+      "nonreproducible or conflicting result"
+    ],
+    "cooperative_controls_are_not_containment": true,
+    "simulated_pass_allowed": false
+  },
+  "validation_execution_allowed": false,
+  "tools_approved": 0,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Documentary definition only. No environment provisioned, no isolation tested, no local versions or hashes independently reverified, no dependencies installed, no upstream code imported or executed, no original executable accessed. R00-L01 through L07 preserved."
+}
