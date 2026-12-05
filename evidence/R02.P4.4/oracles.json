@@ -1,0 +1,536 @@
+{
+  "schema": "r02.p4.4/oracles/v1",
+  "cases": [
+    {
+      "id": "SYN-ID-001",
+      "source": {
+        "path": "fixtures/R02.P3/syn-id.json",
+        "git_blob_sha1": "155da38eefe31002455ffed5b9884bc30444fbaa",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "review_note": "Known empty vector; independent recomputation pending",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-002",
+      "source": {
+        "path": "fixtures/R02.P3/syn-id.json",
+        "git_blob_sha1": "155da38eefe31002455ffed5b9884bc30444fbaa",
+        "pointer": "/cases/1"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "size": 3,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "git_blob_sha1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+      },
+      "review_note": "Known abc vector; independent recomputation pending",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-003",
+      "source": {
+        "path": "fixtures/R02.P3/syn-id.json",
+        "git_blob_sha1": "155da38eefe31002455ffed5b9884bc30444fbaa",
+        "pointer": "/cases/2"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "SIZE_MISMATCH"
+      },
+      "review_note": "3 bytes versus declared 4",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-004",
+      "source": {
+        "path": "fixtures/R02.P3/syn-id.json",
+        "git_blob_sha1": "155da38eefe31002455ffed5b9884bc30444fbaa",
+        "pointer": "/cases/3"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "HASH_MISMATCH"
+      },
+      "review_note": "Nonzero known digest versus zero declaration",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-001",
+      "source": {
+        "path": "fixtures/R02.P3/syn-pe.json",
+        "git_blob_sha1": "655576be76cf5597d4ac477446471d4924b3c32b",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "format": "PE32",
+        "machine": 332,
+        "section_count": 1,
+        "entry_point": 0
+      },
+      "review_note": "32-byte region ends at 544",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-002",
+      "source": {
+        "path": "fixtures/R02.P3/syn-pe.json",
+        "git_blob_sha1": "655576be76cf5597d4ac477446471d4924b3c32b",
+        "pointer": "/cases/1"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "format": "PE32+",
+        "machine": 34404,
+        "section_count": 0
+      },
+      "review_note": "Magic 523 and zero sections",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-003",
+      "source": {
+        "path": "fixtures/R02.P3/syn-pe.json",
+        "git_blob_sha1": "655576be76cf5597d4ac477446471d4924b3c32b",
+        "pointer": "/cases/2"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "directory_status": "ABSENT"
+      },
+      "review_note": "Zero directory address and size",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-004",
+      "source": {
+        "path": "fixtures/R02.P3/syn-pe.json",
+        "git_blob_sha1": "655576be76cf5597d4ac477446471d4924b3c32b",
+        "pointer": "/cases/3"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "RAW_RANGE_OUT_OF_BOUNDS"
+      },
+      "review_note": "512+64 exceeds 544",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-001",
+      "source": {
+        "path": "fixtures/R02.P3/syn-clr.json",
+        "git_blob_sha1": "d3e9b35d5ac0d87c1ef17c409a080e63065ee258",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "flags": 1,
+        "stream_count": 2,
+        "assembly_name": "Synthetic.Metadata.Example",
+        "assembly_version": "2.3.4.5"
+      },
+      "review_note": "Two disjoint streams; version fields join",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-002",
+      "source": {
+        "path": "fixtures/R02.P3/syn-clr.json",
+        "git_blob_sha1": "d3e9b35d5ac0d87c1ef17c409a080e63065ee258",
+        "pointer": "/cases/1"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "clr_status": "ABSENT"
+      },
+      "review_note": "Zero directory",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-003",
+      "source": {
+        "path": "fixtures/R02.P3/syn-clr.json",
+        "git_blob_sha1": "d3e9b35d5ac0d87c1ef17c409a080e63065ee258",
+        "pointer": "/cases/2"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "STREAM_OUT_OF_BOUNDS"
+      },
+      "review_note": "120+16 exceeds 128",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-004",
+      "source": {
+        "path": "fixtures/R02.P3/syn-clr.json",
+        "git_blob_sha1": "d3e9b35d5ac0d87c1ef17c409a080e63065ee258",
+        "pointer": "/cases/3"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "STREAM_OVERLAP"
+      },
+      "review_note": "64..96 overlaps 80..112",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-001",
+      "source": {
+        "path": "fixtures/R02.P3/syn-dep.json",
+        "git_blob_sha1": "c9f50bae9a82971a62c80a593b0ebd8335c1d246",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "managed_count": 2,
+        "native_count": 1,
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "review_note": "Two managed and one native name",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-002",
+      "source": {
+        "path": "fixtures/R02.P3/syn-dep.json",
+        "git_blob_sha1": "c9f50bae9a82971a62c80a593b0ebd8335c1d246",
+        "pointer": "/cases/1"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "managed_count": 0,
+        "native_count": 0,
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "review_note": "Empty lists",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-003",
+      "source": {
+        "path": "fixtures/R02.P3/syn-dep.json",
+        "git_blob_sha1": "c9f50bae9a82971a62c80a593b0ebd8335c1d246",
+        "pointer": "/cases/2"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "managed_count": 2,
+        "distinct_names": 1,
+        "distinct_identities": 2
+      },
+      "review_note": "Two version tuples with one name",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-004",
+      "source": {
+        "path": "fixtures/R02.P3/syn-dep.json",
+        "git_blob_sha1": "c9f50bae9a82971a62c80a593b0ebd8335c1d246",
+        "pointer": "/cases/3"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "EMPTY_REFERENCE_NAME"
+      },
+      "review_note": "Empty name",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-001",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/0"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "TRUNCATED_DOS_HEADER"
+      },
+      "review_note": "One byte before signature check",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-002",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/1"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "INVALID_DOS_SIGNATURE_OR_TRUNCATED_HEADER"
+      },
+      "review_note": "Two bytes; signature check precedes header length",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-003",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/2"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "RANGE_OUT_OF_BOUNDS"
+      },
+      "review_note": "60+8 exceeds 64",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-004",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/3"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "RANGE_OUT_OF_BOUNDS"
+      },
+      "review_note": "Offset exceeds size",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-005",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/4"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "UNAPPROVED_INPUT_ORIGIN"
+      },
+      "review_note": "Unknown origin label rejected",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-006",
+      "source": {
+        "path": "fixtures/R02.P3/syn-neg.json",
+        "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+        "pointer": "/cases/5"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "FIXTURE_SIZE_LIMIT"
+      },
+      "review_note": "Declared size above limit",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-PE32-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "format": "PE32",
+        "section_count": 0,
+        "entry_point": 0
+      },
+      "review_note": "PE32 header recipe",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-PE64-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/1"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "format": "PE32+",
+        "section_count": 0,
+        "entry_point": 0
+      },
+      "review_note": "PE32+ header recipe",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-CLR-ROOT-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/2"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "version": "v0.0",
+        "streams": {
+          "#Strings": [
+            48,
+            16
+          ]
+        }
+      },
+      "review_note": "Stream at 48 length 16",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-TABLES-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/3"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "assembly": {
+          "name": "Example.Assembly",
+          "version": "2.0.0.0"
+        },
+        "assembly_refs": [
+          {
+            "name": "Example.Library",
+            "version": "3.0.0.0"
+          }
+        ]
+      },
+      "review_note": "Rows 32/35 at 32/54; name indices 1/18",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-IMPORT-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/4"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "native_imports": [
+          "example_demo.dll"
+        ],
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "review_note": "Descriptor at 352 and name at 400",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-NEG-001",
+      "source": {
+        "path": "fixtures/R02.P4.1/binary-plan.json",
+        "git_blob_sha1": "70fe9f274e30c6b6c5a33fe6f75ff0c6f51da8a4",
+        "pointer": "/cases/5"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "TRUNCATED_DOS_HEADER"
+      },
+      "review_note": "MZ only, header truncated",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-001",
+      "source": {
+        "path": "fixtures/R02.P4.2/integrated-plan.json",
+        "git_blob_sha1": "beee3413762f8d696414c99cdd5413563a1af2dc",
+        "pointer": "/cases/0"
+      },
+      "outcome": "ACCEPT",
+      "expected": {
+        "pe_format": "PE32",
+        "section_count": 0,
+        "clr_status": "PRESENT",
+        "table_ids": [
+          0,
+          32,
+          35
+        ],
+        "row_counts": [
+          1,
+          1,
+          1
+        ],
+        "assembly": {
+          "name": "Sample.Assembly",
+          "version": "2.0.0.0"
+        },
+        "assembly_refs": [
+          {
+            "name": "Sample.Library",
+            "version": "3.0.0.0"
+          }
+        ],
+        "native_imports": [],
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "review_note": "Table rows at 36/46/68; string indices 16/32",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-002",
+      "source": {
+        "path": "fixtures/R02.P4.2/integrated-plan.json",
+        "git_blob_sha1": "beee3413762f8d696414c99cdd5413563a1af2dc",
+        "pointer": "/cases/1"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "UNMAPPED_OR_AMBIGUOUS_RVA"
+      },
+      "review_note": "Metadata range 640+1024 exceeds 1024",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-003",
+      "source": {
+        "path": "fixtures/R02.P4.2/integrated-plan.json",
+        "git_blob_sha1": "beee3413762f8d696414c99cdd5413563a1af2dc",
+        "pointer": "/cases/2"
+      },
+      "outcome": "REJECT",
+      "expected": {
+        "reason": "INVALID_METADATA_SIGNATURE"
+      },
+      "review_note": "Root signature BAD!",
+      "status": "STATIC_EXPECTATION_ONLY",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "comparison": "Recursive exact-type subset for object fields, exact sequence length and order; rejection requires exact reason; ERROR never passes. Integrated reader observations need explicit projection of pe.format, pe.section_count and numeric table IDs/counts; projection not yet executed.",
+  "limitations": "Manual reasoning and recorded known vectors only; no independent hash computation, fixture materialization or test execution. Expected outcome is not observed."
+}
