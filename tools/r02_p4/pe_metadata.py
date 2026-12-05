@@ -45,6 +45,7 @@ def file_region(data, image, rva, size):
     return matches[0],size
 
 def directory(data,image,index):
+    index=uint(index)
     if index >= len(image["directories"]):
         return None
     d=image["directories"][index]
