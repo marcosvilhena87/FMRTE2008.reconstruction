@@ -1,0 +1,243 @@
+{
+  "schema": "r02.p4.5/readiness/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_READINESS_REVIEW_COMPLETE_NOT_READY",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parents": [
+    {
+      "path": "evidence/R02.P1/tools.json",
+      "commit": "dd88e5dce1ec134e1a7582bc3d83359e07b2a971",
+      "git_blob_sha1": "71de345c1835631407c40e9ab59b68c8130da52e"
+    },
+    {
+      "path": "evidence/R02.P2/environment.json",
+      "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+      "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+    },
+    {
+      "path": "evidence/R02.P4.4/review.json",
+      "commit": "0adf60a14743b2a07954782816e1d959b01c4d33",
+      "git_blob_sha1": "b23c7133d5f7598e8f7d6417e2cf871915f57c80"
+    }
+  ],
+  "environment": [
+    {
+      "id": "ENV-01",
+      "requirement": "Independent isolation evidence; no target materials present",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Contract and upstream B05/B06 reference only",
+      "missing_evidence": "Independent environment inventory and isolation attestation bound to run profile; absence of target material",
+      "verification_stage": "PRE_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-02",
+      "requirement": "Network denied during tests; no external resolution",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Network denial specified, not observed",
+      "missing_evidence": "Independent preventive network policy and denial evidence",
+      "verification_stage": "PRE_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-03",
+      "requirement": "Read-only allowlisted synthetic inputs and tools; confined temporary output",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Read-only input and output contract defined",
+      "missing_evidence": "Mount/access policy, fixture allowlist, independent write-denial evidence",
+      "verification_stage": "PRE_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-04",
+      "requirement": "No target loading, unauthorized child processes or host writes",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Prohibited operations listed",
+      "missing_evidence": "External process policy and independent evidence of preventive denial; no target loading",
+      "verification_stage": "PRE_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-05",
+      "requirement": "Independent monitoring, resource limits and termination on violation",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Proposed quotas and supervision documented",
+      "missing_evidence": "Authenticated supervisor, enforced quotas, termination and quarantine evidence",
+      "verification_stage": "PRE_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-06",
+      "requirement": "Fixture provenance, pre/post hashes, positive and negative controls",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "31 case definitions and provenance references; no materialized buffers or independent oracle checks",
+      "missing_evidence": "Review pinned fixture recipes and authorized input manifest before run; record actual generated hashes and pre/post input identities during authorized stages",
+      "verification_stage": "PRE_RUN_AND_DURING_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-07",
+      "requirement": "Exact toolchain identities, license and transitive lock",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Ten candidates, four individual historical file hashes, zero approved tools",
+      "missing_evidence": "Exact environment identities, complete dependency inventory, provenance and license review; separately record candidate admission and post-validation qualification",
+      "verification_stage": "PRE_RUN_AND_POST_RUN",
+      "verified": false
+    },
+    {
+      "id": "ENV-08",
+      "requirement": "Deterministic outputs, repeat runs, explicit differences and export review",
+      "status": "NOT_VERIFIED",
+      "available_documentary_evidence": "Comparator source and provisional expected results only",
+      "missing_evidence": "Pinned comparator and result schema, planned repetitions and export policy before run; repeatability and reviewed output evidence after run",
+      "verification_stage": "PRE_RUN_AND_POST_RUN",
+      "verified": false
+    }
+  ],
+  "toolchain": [
+    {
+      "name": "CPython",
+      "historical": "3.12.14",
+      "observed": "3.13.5",
+      "sha256": "17b78e0a93175e86f9ac03141924fd7a7f0c0c52e66b34bfa0de20ffef989df1",
+      "artifact": "/opt/pyvenv/bin/python",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "BASELINE_CANDIDATE"
+    },
+    {
+      "name": "hashlib",
+      "observed": "CPython 3.13.5 stdlib",
+      "sha256": "f129b330e6ab878a96085843b3606acd7d157b8fe6edfa15e37fa13988cef19c",
+      "artifact": "/usr/lib/python3.13/hashlib.py",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "BASELINE_CANDIDATE"
+    },
+    {
+      "name": "struct",
+      "observed": "CPython 3.13.5 stdlib",
+      "sha256": "9c231f9497caf513a22dee8f790b07f969b0e45854a0bdd6dd84b492e08c2856",
+      "artifact": "/usr/lib/python3.13/struct.py",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "BASELINE_CANDIDATE"
+    },
+    {
+      "name": "GNU sha256sum",
+      "observed": "9.7",
+      "artifact": "/usr/bin/sha256sum",
+      "sha256": "89f8c1d1ba3c76138f3771e1a91e2796ade6180b1c1e4258c04698ff32787c97",
+      "license": "copyright file located; terms not reviewed",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "INDEPENDENT_HASH_CANDIDATE"
+    },
+    {
+      "name": "jsonschema",
+      "historical": "4.25.1",
+      "observed": "4.26.0",
+      "license": "MIT per installed package metadata",
+      "sha256": null,
+      "status": "VERSION_MISMATCH_PENDING_LOCK_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    },
+    {
+      "name": "cryptography",
+      "historical": "46.0.3",
+      "observed": "46.0.4",
+      "license": "Apache-2.0 OR BSD-3-Clause per installed package metadata",
+      "sha256": null,
+      "status": "VERSION_MISMATCH_PENDING_LOCK_AND_VALIDATION",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    },
+    {
+      "name": "pefile",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    },
+    {
+      "name": "dnfile",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    },
+    {
+      "name": "dotnet/PEReader",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    },
+    {
+      "name": "PowerShell/Get-FileHash",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED",
+      "observation_basis": "INHERITED_R02_P1_NOT_REVERIFIED",
+      "admission": "NOT_APPROVED",
+      "qualification": "PENDING",
+      "proposed_role": "DEFERRED"
+    }
+  ],
+  "summary": {
+    "environment_requirements": 8,
+    "verified": 0,
+    "tool_candidates": 10,
+    "approved": 0,
+    "planned_cases": 31,
+    "tests_executed": 0,
+    "materialized_binary_recipes": 0
+  },
+  "decision": "NO_GO_SYNTHETIC_EXECUTION",
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Documentary review of pinned evidence only. No host inspection, license text verification, independent tool hashes, provisioning, execution or original access. No upstream code imported. Staging pre-run versus run/post-run evidence avoids circular prerequisites but does not waive R02.P2 requirements or authorize execution."
+}
