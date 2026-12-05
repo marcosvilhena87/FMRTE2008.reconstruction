@@ -1,0 +1,363 @@
+{
+  "schema": "r02.p4.3/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_REVIEW_PARTIAL_CORRECTIONS_PUBLISHED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parent": {
+    "path": "evidence/R02.P4.2/implementation.json",
+    "commit": "04f17cd73831b02b81c372799b9c16e59bafab7f",
+    "git_blob_sha1": "754e9883ccbc2cde44f112718db8f0dfc919bf11"
+  },
+  "normative_reference": {
+    "url": "https://www.ecma-international.org/wp-content/uploads/ECMA-335_6th_edition_june_2012.pdf",
+    "edition": "6th, June 2012",
+    "sections": [
+      "II.22",
+      "II.22.1",
+      "II.24.2.6",
+      "II.25"
+    ],
+    "review": "header, index widths, 13 coded-index families and profile restrictions reviewed; exhaustive column-by-column normative comparison of 45 schemas remains pending"
+  },
+  "files": [
+    {
+      "name": "__init__.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "bounds.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "identity.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "pe.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "clr.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "dependencies.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "fixtures.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "evidence.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "pe_metadata.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "clr_metadata.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "assembly_tables.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "declared_imports.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "binary_fixtures.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "rejections.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "table_layout.py",
+      "status": "CORRECTED_UNVALIDATED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "integrated_reader.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    },
+    {
+      "name": "integrated_fixtures.py",
+      "status": "READ_REVIEW_ONLY",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "table_review": {
+    "catalogue_entries": 45,
+    "excluded_profile_ids": [
+      3,
+      5,
+      7,
+      19,
+      22,
+      30,
+      31
+    ],
+    "remaining_candidate_ids": 38,
+    "full_conformance": false,
+    "full_column_audit": false
+  },
+  "cases": [
+    {
+      "id": "SYN-ID-001",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-002",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-003",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-ID-004",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-001",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-002",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-003",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-PE-004",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-001",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-002",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-003",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-CLR-004",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-001",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-002",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-003",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-004",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-001",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-002",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-003",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-004",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-005",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-006",
+      "review": "EXPECTED_OUTCOME_READ_NOT_INDEPENDENTLY_VERIFIED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-PE32-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-PE64-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-CLR-ROOT-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-TABLES-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-IMPORT-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "BIN-NEG-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-001",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-002",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "INT-003",
+      "review": "RECIPE_AND_EXPECTATION_READ_NOT_MATERIALIZED",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "REV-001",
+      "files": [
+        "table_layout.py",
+        "assembly_tables.py"
+      ],
+      "description": "Require reserved header byte 1"
+    },
+    {
+      "id": "REV-002",
+      "files": [
+        "table_layout.py"
+      ],
+      "description": "Reject pointer and edit-and-continue tables in restricted compressed profile"
+    },
+    {
+      "id": "REV-003",
+      "files": [
+        "assembly_tables.py"
+      ],
+      "description": "Reject negative string index"
+    },
+    {
+      "id": "REV-004",
+      "files": [
+        "identity.py"
+      ],
+      "description": "Require exact integer declared size"
+    },
+    {
+      "id": "REV-005",
+      "files": [
+        "rejections.py"
+      ],
+      "description": "Unexpected exceptions return ERROR rather than expected REJECT"
+    },
+    {
+      "id": "REV-006",
+      "files": [
+        "clr_metadata.py"
+      ],
+      "description": "Classify invalid metadata version encoding"
+    },
+    {
+      "id": "REV-007",
+      "files": [
+        "pe_metadata.py"
+      ],
+      "description": "Reject negative directory index"
+    }
+  ],
+  "summary": {
+    "source_files_read": 17,
+    "cases_read": 31,
+    "corrected_files": 6,
+    "corrections": 7,
+    "tests_executed": 0,
+    "tools_approved": 0
+  },
+  "limitations": [
+    "No syntax check, module import, fixture generation or test execution.",
+    "Expected results not independently verified; no full oracle comparator or unified test harness.",
+    "Full normative column review, section-backed integrated fixtures, blob identity checks, environmental provisioning and toolchain qualification pending.",
+    "No original access or upstream code import. R02.P4 remains partial."
+  ],
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  }
+}
