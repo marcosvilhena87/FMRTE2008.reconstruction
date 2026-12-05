@@ -1,0 +1,53 @@
+{
+  "schema": "r02.p4.4/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_CROSSWALK_AND_COMPARATOR_PREPARED_UNVALIDATED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "artifacts": [
+    {
+      "path": "evidence/R02.P4.4/normative.json",
+      "git_blob_sha1": "969fff8c89b92d47abf12adbc41bc03da2422502"
+    },
+    {
+      "path": "evidence/R02.P4.4/oracles.json",
+      "git_blob_sha1": "668a5a32e804b320186dba48f6940715a4073cd0"
+    },
+    {
+      "path": "tools/r02_p4/oracle_compare.py",
+      "git_blob_sha1": "2d87a992862cc8ab9749b45e188c87b650c70acb"
+    }
+  ],
+  "summary": {
+    "table_entries": 45,
+    "provisional_layout_matches": 38,
+    "excluded": 7,
+    "oracles_reviewed": 31,
+    "expected_accepts": 16,
+    "expected_rejects": 15,
+    "python_files": 18,
+    "tests_executed": 0,
+    "tools_approved": 0
+  },
+  "limitations": [
+    "All 45 IDs have individual crosswalk entries, but not every normative clause was independently retrieved; exhaustive primary-source column verification remains pending.",
+    "Oracles reviewed by source reasoning, not independently computed or tested.",
+    "Comparator source only, not imported or syntax checked; no test runner, no authenticated observations, no environmental proof.",
+    "R02.P4 remains partial; no original access or upstream code integration."
+  ],
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  }
+}
