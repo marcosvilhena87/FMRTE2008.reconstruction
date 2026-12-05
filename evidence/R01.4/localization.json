@@ -1,0 +1,112 @@
+{
+  "schema": "r01.4/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_COMPLETE_WITH_RESERVATIONS",
+  "authorization": "ADR-0001",
+  "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
+  "parent": {
+    "path": "evidence/R01.3/metadata.json",
+    "commit": "86ebcfc9e2cfde48ae259746d1078af1d571820e",
+    "git_blob_sha1": "c4957f5179e4939859ea8aecda100ab9bdbeec2d"
+  },
+  "files": [
+    {
+      "id": "ORIG-002",
+      "path": "Languages/english.xml",
+      "bytes": 49817,
+      "git_blob_sha1": "b0824c3895cd0bb4393ec82eb2a150e3692af5bb",
+      "sha256": "1b04d77083a38a27c092c01ec50a932c1da494d626924820e87c8e1ba349e98e",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/Languages/english.xml",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "inspection": {
+        "method": "read-only text inspection; regex extraction, not full XML validation",
+        "root_element": "Language",
+        "utf8_reencoded_byte_count": 49817,
+        "byte_count_matches": true,
+        "bom_character_present": false,
+        "xml_declaration_present": false,
+        "doctype_present": false,
+        "entity_declaration_present": false,
+        "opening_tag_counts": {
+          "Language": 1,
+          "Name": 1,
+          "Strings": 1,
+          "DictionaryEntry": 546
+        },
+        "closing_tag_counts": {
+          "Name": 1,
+          "DictionaryEntry": 546,
+          "Strings": 1,
+          "Language": 1
+        },
+        "entry_count": 546,
+        "unique_literal_keys": 546,
+        "duplicate_key_occurrences": 0,
+        "missing_key_attribute": 0,
+        "empty_key_occurrences": 0,
+        "blank_raw_value_occurrences": 0,
+        "full_xml_validation": "NOT_PERFORMED",
+        "runtime_loading": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "ORIG-003",
+      "path": "Languages/portugues.xml",
+      "bytes": 50851,
+      "git_blob_sha1": "1e190b3f6695b92e91a701f1b3c59530fda083bc",
+      "sha256": "af8b536a33d1afb19589469d159ce44b34576124df524c0b454baf10315117aa",
+      "source_url": "https://github.com/marcosvilhena87/FMRTE2008/blob/cac57cad924126c40d4a7afdcc79fb1e4ffe22de/Languages/portugues.xml",
+      "disposition": "REFERENCE_ONLY",
+      "rights_status": "UNRESOLVED",
+      "inspection": {
+        "method": "read-only text inspection; regex extraction, not full XML validation",
+        "root_element": "Language",
+        "utf8_reencoded_byte_count": 50851,
+        "byte_count_matches": true,
+        "bom_character_present": true,
+        "xml_declaration_present": false,
+        "doctype_present": false,
+        "entity_declaration_present": false,
+        "opening_tag_counts": {
+          "Language": 1,
+          "Name": 1,
+          "Strings": 1,
+          "DictionaryEntry": 544
+        },
+        "closing_tag_counts": {
+          "Name": 1,
+          "DictionaryEntry": 544,
+          "Strings": 1,
+          "Language": 1
+        },
+        "entry_count": 544,
+        "unique_literal_keys": 544,
+        "duplicate_key_occurrences": 0,
+        "missing_key_attribute": 0,
+        "empty_key_occurrences": 1,
+        "blank_raw_value_occurrences": 1,
+        "full_xml_validation": "NOT_PERFORMED",
+        "runtime_loading": "NOT_VERIFIED"
+      }
+    }
+  ],
+  "comparison": {
+    "shared_literal_keys": 540,
+    "english_only_literal_keys": 6,
+    "portuguese_only_literal_keys": 4,
+    "shared_nonempty_literal_keys": 540,
+    "comparison_basis": "literal key attribute values, case-sensitive; no XML entity normalization; no translation text published"
+  },
+  "restrictions": {
+    "operational_authorization": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Text retrieved in memory only, no original files or translation strings published or persisted in destination. Regex counts are not XML parser validation. Byte counts from UTF-8 re-encoding, not independent hash verification. No language quality, locale variant, runtime loading or functional equivalence established. R00-L01 through L07 remain."
+}
