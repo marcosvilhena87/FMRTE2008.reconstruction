@@ -1,0 +1,87 @@
+{
+  "schema": "r02.p3/fixture-family/v1",
+  "family": "SYN-NEG",
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "target_derived": false,
+  "representation": "declarative models or short literal data; not executable PE/CLR images",
+  "oracle_status": "EXPECTED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "SYN-NEG-001",
+      "input": {
+        "encoding": "hex",
+        "bytes": "4d"
+      },
+      "expected": {
+        "reason": "TRUNCATED_DOS_HEADER"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-002",
+      "input": {
+        "encoding": "hex",
+        "bytes": "0000"
+      },
+      "expected": {
+        "reason": "INVALID_DOS_SIGNATURE_OR_TRUNCATED_HEADER",
+        "precedence": "signature first if two bytes available"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-003",
+      "input": {
+        "layout": "RANGE_MODEL",
+        "file_size": 64,
+        "offset": 60,
+        "length": 8
+      },
+      "expected": {
+        "reason": "RANGE_OUT_OF_BOUNDS"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-004",
+      "input": {
+        "layout": "RANGE_MODEL",
+        "file_size": 64,
+        "offset": 4294967295,
+        "length": 2
+      },
+      "expected": {
+        "reason": "RANGE_OUT_OF_BOUNDS"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-005",
+      "input": {
+        "layout": "INPUT_CONTRACT",
+        "declared_origin": "UNKNOWN"
+      },
+      "expected": {
+        "reason": "UNAPPROVED_INPUT_ORIGIN"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-NEG-006",
+      "input": {
+        "layout": "INPUT_CONTRACT",
+        "declared_size": 1048577
+      },
+      "expected": {
+        "reason": "FIXTURE_SIZE_LIMIT"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    }
+  ]
+}
