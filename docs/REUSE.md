@@ -2,7 +2,7 @@
 
 | Source | Observation | Disposition |
 |---|---|---|
-| FMRTE2008 @ cac57cad924126c40d4a7afdcc79fb1e4ffe22de | 23 files: executable, config, two language XMLs, 19 images | Reference only; rights and hashes pending |
+| FMRTE2008 @ cac57cad924126c40d4a7afdcc79fb1e4ffe22de | 23 files: executable, config, two language XMLs, 19 images | Reference only; SHA-256 recorded in R00.4, independent cross-check and rights pending |
 | FMRTE2008.decompilation @ da024bc2d1e3a540619329f4f9b648bddbc1dec2 | README only on main; OR00.7, DC00.2-P documented | Governance reference; gates remain pending |
 | FMRTE2008.reverse_engineering | API reports empty | Prior implementation not recovered |
 | FMRTE.2008 | API reports empty | Prior WPF implementation not recovered |
