@@ -351,7 +351,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 32,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 1594,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-014",
@@ -371,7 +387,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 32,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 1,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 4921,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-015",
@@ -391,7 +423,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 22,
+        "height": 22,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 1315,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-016",
@@ -411,7 +459,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 32,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 1,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 5507,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-017",
@@ -431,7 +495,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 32,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 1,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 5634,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-018",
@@ -451,7 +531,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3278,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-019",
@@ -471,7 +567,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3281,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-020",
@@ -491,7 +603,23 @@
         "relevance_documentary": "MEDIUM",
         "dependencies_status": "NOT_ESTABLISHED"
       },
-      "inspection": null
+      "inspection": {
+        "status": "HEADER_OBSERVED",
+        "format": "PNG",
+        "width": 24,
+        "height": 24,
+        "bit_depth": 8,
+        "color_type": 6,
+        "alpha_channel": true,
+        "transparency_chunk": false,
+        "interlace": 0,
+        "iend_present": true,
+        "chunk_bounds_checked": true,
+        "crc_checked": false,
+        "decoded_bytes": 3280,
+        "visual_content": "NOT_INSPECTED",
+        "runtime_use": "NOT_VERIFIED"
+      }
     },
     {
       "id": "ORIG-021",
