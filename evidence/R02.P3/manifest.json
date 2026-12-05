@@ -1,0 +1,112 @@
+{
+  "schema": "r02.p3/v1",
+  "date": "2026-12-05",
+  "status": "DECLARATIVE_FIXTURES_PREPARED_VALIDATION_PENDING",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parent": {
+    "path": "evidence/R02.P2/environment.json",
+    "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+    "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+  },
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "families": [
+    {
+      "family": "SYN-ID",
+      "path": "fixtures/R02.P3/syn-id.json",
+      "commit": "43fb8f8dc0bdebb594d2fc9b49d7692a13e01d89",
+      "git_blob_sha1": "155da38eefe31002455ffed5b9884bc30444fbaa",
+      "count": 4,
+      "positive": 2,
+      "negative": 2
+    },
+    {
+      "family": "SYN-PE",
+      "path": "fixtures/R02.P3/syn-pe.json",
+      "commit": "04c4b531a3a27c607646f236c60cbf2f3bda1ef5",
+      "git_blob_sha1": "655576be76cf5597d4ac477446471d4924b3c32b",
+      "count": 4,
+      "positive": 3,
+      "negative": 1
+    },
+    {
+      "family": "SYN-CLR",
+      "path": "fixtures/R02.P3/syn-clr.json",
+      "commit": "292f2bae5b73fdf770eb5ef6b439e70133efdec7",
+      "git_blob_sha1": "d3e9b35d5ac0d87c1ef17c409a080e63065ee258",
+      "count": 4,
+      "positive": 2,
+      "negative": 2
+    },
+    {
+      "family": "SYN-DEP",
+      "path": "fixtures/R02.P3/syn-dep.json",
+      "commit": "8ad201966b0099006dd1e3ce21aa82e5fe708dc7",
+      "git_blob_sha1": "c9f50bae9a82971a62c80a593b0ebd8335c1d246",
+      "count": 4,
+      "positive": 3,
+      "negative": 1
+    },
+    {
+      "family": "SYN-NEG",
+      "path": "fixtures/R02.P3/syn-neg.json",
+      "commit": "ef3881aae24a2880041eee121ae97fda70e8582e",
+      "git_blob_sha1": "83f795e3598c66ec6f28c9cbdba114d531db6bfa",
+      "count": 6,
+      "positive": 0,
+      "negative": 6
+    }
+  ],
+  "case_ids": [
+    "SYN-ID-001",
+    "SYN-ID-002",
+    "SYN-ID-003",
+    "SYN-ID-004",
+    "SYN-PE-001",
+    "SYN-PE-002",
+    "SYN-PE-003",
+    "SYN-PE-004",
+    "SYN-CLR-001",
+    "SYN-CLR-002",
+    "SYN-CLR-003",
+    "SYN-CLR-004",
+    "SYN-DEP-001",
+    "SYN-DEP-002",
+    "SYN-DEP-003",
+    "SYN-DEP-004",
+    "SYN-NEG-001",
+    "SYN-NEG-002",
+    "SYN-NEG-003",
+    "SYN-NEG-004",
+    "SYN-NEG-005",
+    "SYN-NEG-006"
+  ],
+  "counts": {
+    "cases": 22,
+    "positive": 10,
+    "negative": 12,
+    "executed": 0
+  },
+  "oracle_status": "EXPECTED_NOT_EXECUTED",
+  "materialization": {
+    "literal_identity_and_short_negative_bytes": "specified as hex",
+    "pe_clr_dependency_models": "declarative only; byte-level fixtures and independently verified oracles still pending",
+    "executable_images_created": false
+  },
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Readback and documentary enumeration only. No tests, parsers, generators, fixture materialization or hash verification executed. Expected outcomes are proposed, not measured; PE/CLR models are not valid binary format samples. No upstream code imported, no original materials accessed. R00-L01 through L07 preserved."
+}
