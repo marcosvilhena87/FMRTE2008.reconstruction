@@ -1,0 +1,492 @@
+{
+  "schema": "r02.p1/v1",
+  "date": "2026-12-05",
+  "status": "INVENTORY_COMPLETE_QUALIFICATION_PENDING",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "upstream": {
+    "repository": "marcosvilhena87/FMRTE2008.decompilation",
+    "commit": "d10bc9af522b0e3a87a3eabd18ea2ae79f0664c1",
+    "tree_truncated": false,
+    "counts": {
+      "DC00.2-P-C": 10,
+      "DC00.2-P-C2": 9,
+      "DC00.2-P-C3.1-R1": 12,
+      "DC00.2-P-C3.1": 6,
+      "DC00.2-P": 23,
+      "README.md": 1
+    },
+    "files": [
+      {
+        "path": "DC00.2-P-C/README.md",
+        "bytes": 1154,
+        "git_blob_sha1": "15470e6e28115680950c87eaef365f299660d879",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C/fixtures/Synthetic.cs",
+        "bytes": 625,
+        "git_blob_sha1": "df00ec310e59649269837f41a5c5b87f5aed1191",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P-C/fixtures/source-expectations.json",
+        "bytes": 302,
+        "git_blob_sha1": "22c7435021035cd1e4c179122637ecff3b892a88",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C/fixtures/tiny-il.json",
+        "bytes": 448,
+        "git_blob_sha1": "6d0423106fa23bda599759d4a987e21f701d23cd",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P-C/policies/external-contract.json",
+        "bytes": 918,
+        "git_blob_sha1": "b73af6dc3335e7083f52b6113ea2bff4dd249a02",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C/preparation-report.json",
+        "bytes": 597,
+        "git_blob_sha1": "9a8c949d5b6bbada435e540fc21750965814f009",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C/supervisor/__init__.py",
+        "bytes": 57,
+        "git_blob_sha1": "3ccde1051e8f7b083380a4443967e8a2654c265d",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C/supervisor/harness.py",
+        "bytes": 5922,
+        "git_blob_sha1": "7fe583f636345026226354fa8881bd1b8cbd9bd5",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C/supervisor/validation.py",
+        "bytes": 2553,
+        "git_blob_sha1": "41ed962679562b16802b44299edc1b0e0f127e51",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C/tests/plan.json",
+        "bytes": 15945,
+        "git_blob_sha1": "b5b0c919a8c5188324931c3d75e6b99e0a58c051",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C2/README.md",
+        "bytes": 1803,
+        "git_blob_sha1": "177ddd8ad3427141dd36c4213719667e052dda2c",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C2/fixtures/il-structural.json",
+        "bytes": 1471,
+        "git_blob_sha1": "bc9b642baec87597c6192cf1da5f766cb1ddefa0",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P-C2/policies/external-adapter.json",
+        "bytes": 957,
+        "git_blob_sha1": "1d815dadd5c1d11a8712147822376b186b5612c2",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C2/preparation-report.json",
+        "bytes": 675,
+        "git_blob_sha1": "04d0b47a73b963051ddb6b66716c5b1ea2036770",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C2/supervisor/__init__.py",
+        "bytes": 69,
+        "git_blob_sha1": "f626c83f07fd091166b3305db37638d0e635d6cd",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C2/supervisor/evidence.py",
+        "bytes": 4335,
+        "git_blob_sha1": "9c4d6da136389a737ffc5ab357da38bfb5923f77",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C2/supervisor/harness.py",
+        "bytes": 3255,
+        "git_blob_sha1": "d84ae4f3f930ba81defca3a780c88fbc44aaf912",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C2/supervisor/il.py",
+        "bytes": 5466,
+        "git_blob_sha1": "a928973c8bfb6d728c82dce1c616b1bfb28146e6",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P-C2/tests/plan.json",
+        "bytes": 16049,
+        "git_blob_sha1": "9eb5b2bda44edd8c43345d5a9d6d7fcef650b979",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/README.md",
+        "bytes": 4077,
+        "git_blob_sha1": "3990f1033dde971055e7b3af9fa9b7e5681d2a66",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/anchors.json",
+        "bytes": 1225,
+        "git_blob_sha1": "82b295d9a9ad5f8a459f7ac7965063d83175c568",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/audit.py",
+        "bytes": 2429,
+        "git_blob_sha1": "10f9dbd67671f928a5130e93c986859fbd85a832",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/baseline-reproduced.json",
+        "bytes": 44856,
+        "git_blob_sha1": "ad50206f58f5c74f7f8ba98a4d946773d38293c6",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/cases.py",
+        "bytes": 7698,
+        "git_blob_sha1": "5bc12033837b53a1b487b1529ce7f342a29a6978",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/components.py",
+        "bytes": 2497,
+        "git_blob_sha1": "cb1323fe287178153f89a1a9f1d5e8d505be27dd",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/oracles.py",
+        "bytes": 6264,
+        "git_blob_sha1": "8fe137c54dcbbbcb8809b970083a102040c57b82",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/results.json",
+        "bytes": 49332,
+        "git_blob_sha1": "7a37e0b04b704305f3d46d4ceafd57457ba6530d",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/run.py",
+        "bytes": 6515,
+        "git_blob_sha1": "36db34fad3883a537e959c77245ebcc9c3c7f452",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/test_revision.py",
+        "bytes": 7836,
+        "git_blob_sha1": "7dc40d479a46b80b078e2535464c5d682e414075",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/tests.log",
+        "bytes": 1283,
+        "git_blob_sha1": "fac99675a2bf7445b78be16de8c5ae5f456663c2",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1-R1/vectors_r1.py",
+        "bytes": 5009,
+        "git_blob_sha1": "f97332360d3a97b998a874646be081b97d6a1b85",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1/README.md",
+        "bytes": 1745,
+        "git_blob_sha1": "da7506503c0de7d820ea99512735d72f3c7fb41c",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1/historical.py",
+        "bytes": 773,
+        "git_blob_sha1": "9ecf101f008207b934dc619e8a2a119f2c4a491d",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1/legacy.py",
+        "bytes": 6492,
+        "git_blob_sha1": "c4259766abfba48c3ba5193b9a25b49d8094b084",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1/results.json",
+        "bytes": 44856,
+        "git_blob_sha1": "ad50206f58f5c74f7f8ba98a4d946773d38293c6",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P-C3.1/run.py",
+        "bytes": 4573,
+        "git_blob_sha1": "280d6336fc67fe1a6265af588a2d39c9c5a31759",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P-C3.1/vectors.py",
+        "bytes": 4614,
+        "git_blob_sha1": "ac390e8f640f6226efef6b15c21b109db86fe53b",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/README.md",
+        "bytes": 1966,
+        "git_blob_sha1": "591168f20f7b174de1dacf7551cf66b0284f6402",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P/SHA256SUMS.txt",
+        "bytes": 1948,
+        "git_blob_sha1": "92c52e57dba3736c6a55322d606267d54917a157",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P/baseline.json",
+        "bytes": 4036,
+        "git_blob_sha1": "102ceb66afe9bd44caf7f08b686f96d96801ffa5",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P/fixtures/identity.json",
+        "bytes": 410,
+        "git_blob_sha1": "b4c729f40fc83ebef2903ebbf531935b7a7b5896",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/fixtures/method-pairs.json",
+        "bytes": 1191,
+        "git_blob_sha1": "5f4b94e93866e84ba026a8d47c6f8f7429d2c756",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P/fixtures/opaque.txt",
+        "bytes": 42,
+        "git_blob_sha1": "b99a581c055f56a15cd90e66c20992b785ca76af",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/fixtures/rows.json",
+        "bytes": 207,
+        "git_blob_sha1": "5f7c769ed90360eff0ad8d4aa8502070e81b76db",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/policies/B05.json",
+        "bytes": 440,
+        "git_blob_sha1": "1436a7a57cf12336c85022023f6a911bec2d1fa4",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/policies/B06.json",
+        "bytes": 487,
+        "git_blob_sha1": "05ce765c725d13ff5f964af7bb45a5b302639246",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/policies/trust.json",
+        "bytes": 363,
+        "git_blob_sha1": "a00321a2b7a65146f8c7e42f2f99945827a8b01d",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/preparation-report.json",
+        "bytes": 546,
+        "git_blob_sha1": "0ff3225730df61cbee346390d8420de5a4fd3862",
+        "disposition": "HISTORICAL_REFERENCE"
+      },
+      {
+        "path": "DC00.2-P/requirements.txt",
+        "bytes": 40,
+        "git_blob_sha1": "fe68d47320bead560ae35cec90785e7af549bd1f",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/artifact.schema.json",
+        "bytes": 433,
+        "git_blob_sha1": "96859e05811da56253f22ba910e1094522abe417",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/gate.schema.json",
+        "bytes": 1272,
+        "git_blob_sha1": "7c956e4f4431b5cef039f031423da849e2f4cf2c",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/link.schema.json",
+        "bytes": 1019,
+        "git_blob_sha1": "0bff3d2515317121de3785d9cd49c8325ded474e",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/manifest.schema.json",
+        "bytes": 4628,
+        "git_blob_sha1": "088a7c9a5138a9d621e30301b9f6bb6edfac167c",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/methoddef.schema.json",
+        "bytes": 2915,
+        "git_blob_sha1": "6223ed37bb2f2f5fd5d767deb99f5196a69f367b",
+        "disposition": "EXCLUDED_OR_DEFERRED_IL_OR_COMPILATION"
+      },
+      {
+        "path": "DC00.2-P/schemas/result.schema.json",
+        "bytes": 1237,
+        "git_blob_sha1": "14db936542fe1649ea13a22cbe4f2217ac442bad",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/revocation.schema.json",
+        "bytes": 674,
+        "git_blob_sha1": "aa41daa5de3354e1d493469bc66c1517386516e9",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/schemas/row.schema.json",
+        "bytes": 475,
+        "git_blob_sha1": "a4a5d440b1e58b575b6d8fcf1028b6ac7f8b8774",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/supervisor/__init__.py",
+        "bytes": 52,
+        "git_blob_sha1": "40379cd625d00f44f14baf65e6f62fec32a84112",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/supervisor/validator.py",
+        "bytes": 6502,
+        "git_blob_sha1": "2855863c8078fb4f0726252bacd8e3751498ca67",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "DC00.2-P/tests/catalog.json",
+        "bytes": 37263,
+        "git_blob_sha1": "f788237a450e1ffe896ea797774e4539d5f83586",
+        "disposition": "CANDIDATE_DOCUMENTARY_REVIEW_ONLY"
+      },
+      {
+        "path": "README.md",
+        "bytes": 1330,
+        "git_blob_sha1": "667508a6c5442bc50696183aaea621d7071f0af1",
+        "disposition": "HISTORICAL_REFERENCE"
+      }
+    ],
+    "license_named_paths": [],
+    "rights": "UNRESOLVED",
+    "review_scope": "tree and five package READMEs plus requirements.txt; no source code imported or run"
+  },
+  "tools": [
+    {
+      "name": "CPython",
+      "historical": "3.12.14",
+      "observed": "3.13.5",
+      "sha256": "17b78e0a93175e86f9ac03141924fd7a7f0c0c52e66b34bfa0de20ffef989df1",
+      "artifact": "/opt/pyvenv/bin/python",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION"
+    },
+    {
+      "name": "hashlib",
+      "observed": "CPython 3.13.5 stdlib",
+      "sha256": "f129b330e6ab878a96085843b3606acd7d157b8fe6edfa15e37fa13988cef19c",
+      "artifact": "/usr/lib/python3.13/hashlib.py",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION"
+    },
+    {
+      "name": "struct",
+      "observed": "CPython 3.13.5 stdlib",
+      "sha256": "9c231f9497caf513a22dee8f790b07f969b0e45854a0bdd6dd84b492e08c2856",
+      "artifact": "/usr/lib/python3.13/struct.py",
+      "license": "NOT_LOCALLY_VERIFIED",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION"
+    },
+    {
+      "name": "GNU sha256sum",
+      "observed": "9.7",
+      "artifact": "/usr/bin/sha256sum",
+      "sha256": "89f8c1d1ba3c76138f3771e1a91e2796ade6180b1c1e4258c04698ff32787c97",
+      "license": "copyright file located; terms not reviewed",
+      "status": "CANDIDATE_PENDING_PROVENANCE_AND_VALIDATION"
+    },
+    {
+      "name": "jsonschema",
+      "historical": "4.25.1",
+      "observed": "4.26.0",
+      "license": "MIT per installed package metadata",
+      "sha256": null,
+      "status": "VERSION_MISMATCH_PENDING_LOCK_AND_VALIDATION"
+    },
+    {
+      "name": "cryptography",
+      "historical": "46.0.3",
+      "observed": "46.0.4",
+      "license": "Apache-2.0 OR BSD-3-Clause per installed package metadata",
+      "sha256": null,
+      "status": "VERSION_MISMATCH_PENDING_LOCK_AND_VALIDATION"
+    },
+    {
+      "name": "pefile",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED"
+    },
+    {
+      "name": "dnfile",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED"
+    },
+    {
+      "name": "dotnet/PEReader",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED"
+    },
+    {
+      "name": "PowerShell/Get-FileHash",
+      "observed": "NOT_FOUND_IN_CURRENT_ENVIRONMENT",
+      "license": "NOT_VERIFIED",
+      "sha256": null,
+      "status": "DEFERRED_NOT_INSTALLED_OR_DISCOVERED"
+    }
+  ],
+  "summary": {
+    "upstream_files": 61,
+    "tool_candidates": 10,
+    "tools_approved": 0,
+    "historical_version_matches": 0,
+    "source_code_review_complete": false
+  },
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "Local inventory commands only, not synthetic tests; local hashes cover listed files only, not full toolchain or dependencies. Package license metadata is not independent license review; provenance and transitive locks unresolved. No original executable accessed, no upstream code imported or executed. Prior results historical only. R00-L01 through L07 preserved."
+}
