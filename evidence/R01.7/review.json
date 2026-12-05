@@ -1,0 +1,85 @@
+{
+  "schema": "r01.7/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_REVIEW_PASSED_WITH_RESERVATIONS",
+  "authorization": "ADR-0001",
+  "source_commit": "cac57cad924126c40d4a7afdcc79fb1e4ffe22de",
+  "evidence_sources": [
+    {
+      "phase": "R00.4",
+      "path": "evidence/R00.4/baseline.json",
+      "commit": "848fa072061f065b7ef86f1b25987cdf43fc00a4",
+      "git_blob_sha1": "6d4efc2eef04a51fe156cdb5d863fb38e8383f1a"
+    },
+    {
+      "phase": "R01.1",
+      "path": "evidence/R01.1/canonical-inventory.json",
+      "commit": "3b75cf439395877ba106dedf8ee58aa862bdeee7",
+      "git_blob_sha1": "95b18a92283523ca0a63a36eeff5f8f522d1b22f"
+    },
+    {
+      "phase": "R01.2",
+      "path": "evidence/R01.2/classification.json",
+      "commit": "a2f897978f5d652c8ea2168e5bd3d57b8b6c3313",
+      "git_blob_sha1": "fb45f9c45e67c24764a51507f79a20c70a13320d"
+    },
+    {
+      "phase": "R01.3",
+      "path": "evidence/R01.3/metadata.json",
+      "commit": "86ebcfc9e2cfde48ae259746d1078af1d571820e",
+      "git_blob_sha1": "c4957f5179e4939859ea8aecda100ab9bdbeec2d"
+    },
+    {
+      "phase": "R01.4",
+      "path": "evidence/R01.4/localization.json",
+      "commit": "12976dcf67be20978aff19b99116a4cbbbe8a244",
+      "git_blob_sha1": "60d2c6077eff42aa49b9b72ed1931d47892ffef9"
+    },
+    {
+      "phase": "R01.5",
+      "path": "evidence/R01.5/resources.json",
+      "commit": "aeab344f844bc8c17377c0d80c035882223180a8",
+      "git_blob_sha1": "edfca550fcb8d831ace192ae003d2d75220da3ff"
+    },
+    {
+      "phase": "R01.6",
+      "path": "evidence/R01.6/traceability.json",
+      "commit": "e5c813f9a6e762ef8df8d89358ac8e675a3182c1",
+      "git_blob_sha1": "4a1d33916e945c9f9552d162c350682af3aece1a"
+    }
+  ],
+  "checks": {
+    "manifest_count": 7,
+    "canonical_files": 23,
+    "total_bytes": 835178,
+    "file_evidence_pointers_resolved": 114,
+    "specific_evidence_pointers_resolved": 23,
+    "aggregate_pointers_resolved": 2,
+    "identity_discrepancies": 0,
+    "failures": [],
+    "reference_only": 23,
+    "rights_unresolved": 23,
+    "confirmed_dependencies": 0
+  },
+  "reservations": [
+    "R00-L01",
+    "R00-L02",
+    "R00-L03",
+    "R00-L04",
+    "R00-L05",
+    "R00-L06",
+    "R00-L07"
+  ],
+  "restrictions": {
+    "operational_authorization": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "R02": "BLOCKED_PENDING_SEPARATE_AUTHORIZATION",
+  "limitations": "Documentary audit of pinned manifests only. No original bytes accessed, no independent SHA-256 or Git blob recalculation, no full XML/image validation, no functional tests, no rights clearance. No target execution, decompilation, live access, memory writes or asset/code import. No authorization for R02."
+}
