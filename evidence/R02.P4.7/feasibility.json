@@ -1,0 +1,151 @@
+{
+  "schema": "r02.p4.7/v1",
+  "date": "2026-12-05",
+  "status": "DOCUMENTARY_FEASIBILITY_REVIEW_COMPLETE_EXTERNAL_INFRASTRUCTURE_REQUIRED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parent": {
+    "path": "evidence/R02.P4.6/provisioning-plan.json",
+    "commit": "fa4881d4fbffceb047c4dcffb9e51fa5ce5fb7f4",
+    "git_blob_sha1": "f1ee76d8013ef1e19359740cd5a3f495125be709"
+  },
+  "inventory": {
+    "scope": "current assistant execution container only; not user's computer or physical host",
+    "method": "read-only OS metadata, executable path lookup, device visibility and resource metadata; no project modules or containment tests",
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "architecture": "x86_64",
+    "virtualization_report": "container-other",
+    "logical_cpu_count": 5,
+    "reported_memory_kib": 6090644,
+    "cgroup_memory_max_bytes": 4294967296,
+    "paths": {
+      "python": "/opt/pyvenv/bin/python",
+      "sha256sum": "/usr/bin/sha256sum"
+    },
+    "not_on_path": [
+      "qemu-system-x86_64",
+      "virsh",
+      "VBoxManage",
+      "podman",
+      "docker"
+    ],
+    "not_visible": [
+      "/dev/kvm",
+      "/var/run/docker.sock"
+    ],
+    "limitations": "Absence from PATH or visibility does not establish absence on host. Resource metadata does not establish enforced per-run quotas. No version recheck, hash or license verification."
+  },
+  "candidates": [
+    {
+      "id": "CURRENT_CONTAINER",
+      "availability": "OBSERVED",
+      "decision": "ENV_DOC_ONLY",
+      "reason": "No independent external supervision or VM provisioning capability evidenced."
+    },
+    {
+      "id": "EXTERNAL_DISPOSABLE_VM",
+      "availability": "NOT_CONFIRMED",
+      "decision": "PREFERRED_CONDITIONAL_CANDIDATE",
+      "reason": "Matches proposed architecture if independently provisioned and verified."
+    },
+    {
+      "id": "DEDICATED_ISOLATED_HOST",
+      "availability": "NOT_CONFIRMED",
+      "decision": "ALTERNATIVE_CONDITIONAL",
+      "reason": "Requires equivalent independent evidence."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "ENV-01",
+      "observation": "Container metadata only; no independently identified VM or absence-of-original attestation",
+      "verified": false
+    },
+    {
+      "id": "ENV-02",
+      "observation": "No independent network policy evidence; no network test performed",
+      "verified": false
+    },
+    {
+      "id": "ENV-03",
+      "observation": "No verified read-only mounts or output confinement for ENV-SYN",
+      "verified": false
+    },
+    {
+      "id": "ENV-04",
+      "observation": "No independent preventive process/filesystem evidence",
+      "verified": false
+    },
+    {
+      "id": "ENV-05",
+      "observation": "4 GiB container cgroup limit observed; not evidence of proposed 512 MiB run limit or external supervisor",
+      "verified": false
+    },
+    {
+      "id": "ENV-06",
+      "observation": "Prior fixture manifests only; no new provenance or materialization evidence",
+      "verified": false
+    },
+    {
+      "id": "ENV-07",
+      "observation": "Python and sha256sum paths visible; exact dependency lock and provenance absent",
+      "verified": false
+    },
+    {
+      "id": "ENV-08",
+      "observation": "Prior comparator and oracle documentation only; no runs or reproducibility evidence",
+      "verified": false
+    }
+  ],
+  "work_packages": [
+    {
+      "id": "PV-01",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-02",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-03",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-04",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-05",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PV-06",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "next_action": "Owner identifies external infrastructure and independent reviewer; collect documentary identity/configuration evidence before PV-01 acceptance. No automatic provisioning or test permission.",
+  "summary": {
+    "candidates": 3,
+    "environment_verified": 0,
+    "packages_completed": 0,
+    "tools_approved": 0,
+    "tests_executed": 0
+  },
+  "decision": "NO_GO_SYNTHETIC_EXECUTION",
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  },
+  "limitations": "No host access, external platform selection, provisioning, installation, containment probe, project execution, original access or simulated proof. R00-L01–L07 preserved."
+}
