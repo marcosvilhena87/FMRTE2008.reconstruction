@@ -1,0 +1,114 @@
+{
+  "schema": "r02.p3/fixture-family/v1",
+  "family": "SYN-DEP",
+  "origin": "INDEPENDENTLY_AUTHORED_SYNTHETIC",
+  "target_derived": false,
+  "representation": "declarative models or short literal data; not executable PE/CLR images",
+  "oracle_status": "EXPECTED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "SYN-DEP-001",
+      "input": {
+        "assembly_refs": [
+          {
+            "name": "Synthetic.Library.A",
+            "version": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Synthetic.Library.B",
+            "version": [
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "native_imports": [
+          "synthetic_example.dll"
+        ]
+      },
+      "expected": {
+        "managed_count": 2,
+        "native_count": 1,
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "outcome": "ACCEPT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-002",
+      "input": {
+        "assembly_refs": [],
+        "native_imports": []
+      },
+      "expected": {
+        "managed_count": 0,
+        "native_count": 0,
+        "runtime_use": "NOT_VERIFIED"
+      },
+      "outcome": "ACCEPT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-003",
+      "input": {
+        "assembly_refs": [
+          {
+            "name": "Synthetic.Library.A",
+            "version": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Synthetic.Library.A",
+            "version": [
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "native_imports": []
+      },
+      "expected": {
+        "managed_count": 2,
+        "distinct_names": 1,
+        "distinct_identities": 2
+      },
+      "outcome": "ACCEPT",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "SYN-DEP-004",
+      "input": {
+        "assembly_refs": [
+          {
+            "name": "",
+            "version": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "native_imports": []
+      },
+      "expected": {
+        "reason": "EMPTY_REFERENCE_NAME"
+      },
+      "outcome": "REJECT",
+      "execution": "NOT_RUN"
+    }
+  ]
+}
