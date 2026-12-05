@@ -46,49 +46,49 @@
       "path": "images/toolbar/OptionsButtonDown.png",
       "size": 4359,
       "git_blob_sha1": "db47ffb71cae3069af34310eb34bd13fb8a77655",
-      "sha256": null
+      "sha256": "434b80bbfbb12b1552318913a4ba548c73c72c6a97d1c3e764b7ecb5a9dd9697"
     },
     {
       "path": "images/toolbar/OptionsButtonHover.png",
       "size": 4688,
       "git_blob_sha1": "e6de63aec92e8bf6d8e7bb6caa539622d004dbd3",
-      "sha256": null
+      "sha256": "804bb87790b1e6093a047803aae1098c5dc0b07b353f8a8deaca60fe0e332e3a"
     },
     {
       "path": "images/toolbar/bugReport.png",
       "size": 4423,
       "git_blob_sha1": "fe8daaf12be01b8cc5de814c7eb84db46e1e516a",
-      "sha256": null
+      "sha256": "c9835f44eef14d75ccdcde8478bf2b38cfb107fb056ca42db9098d4ff5999404"
     },
     {
       "path": "images/toolbar/currentPerson-Down.png",
       "size": 3675,
       "git_blob_sha1": "934a9ff595de58d717ae436e5bc893969dd6d5cc",
-      "sha256": null
+      "sha256": "7a9d290ab54070661f948e61575258c3019b32ff742fe450adfcb107b97b4886"
     },
     {
       "path": "images/toolbar/currentPerson-Hover.png",
       "size": 3650,
       "git_blob_sha1": "47104c6565858247a921d70df6f12ef1a510c67a",
-      "sha256": null
+      "sha256": "0712d64719bf7c6fa6f41c694c166f28e9c4ce686a60b3ae1917c643117db748"
     },
     {
       "path": "images/toolbar/currentPerson-Normal.png",
       "size": 3507,
       "git_blob_sha1": "5b4d9822aeb691b43d384922cff62615136b9ac6",
-      "sha256": null
+      "sha256": "fd871aff5af432430b784006f44a7f1383def74cca275f1ae50706b5d9e5d924"
     },
     {
       "path": "images/toolbar/fileclose.png",
       "size": 1594,
       "git_blob_sha1": "8acc84d11a0411695db414ff2bc3d6dee4f2b442",
-      "sha256": null
+      "sha256": "775bbde00cc52eea4f4ffc64da3f2f6c2d0f9a3d9327b55c89c568560dec13b1"
     },
     {
       "path": "images/toolbar/filecloseHover.png",
       "size": 4921,
       "git_blob_sha1": "f9bdf14cc481252004ad606bd4a36d900716d3ac",
-      "sha256": null
+      "sha256": "c8c9cbf44272f86bd074d30450a7041696e2c35f5eff7267115e811910e4356c"
     },
     {
       "path": "images/toolbar/kfm_home.png",
