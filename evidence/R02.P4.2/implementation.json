@@ -1,0 +1,78 @@
+{
+  "schema": "r02.p4.2/v1",
+  "date": "2026-12-05",
+  "status": "STRUCTURAL_SOURCE_PREPARED_UNVALIDATED",
+  "authorization": [
+    "ADR-0001",
+    "ADR-0002"
+  ],
+  "parents": [
+    {
+      "path": "evidence/R02.P4.1/implementation.json",
+      "commit": "8fd575addea890cc1549670bba7686474dec9b23",
+      "git_blob_sha1": "df0b2b71862409da66480a7875355e740f4cf7f5"
+    },
+    {
+      "path": "evidence/R02.P2/environment.json",
+      "commit": "c483dde5a4cc2ebc5eaa9f73f7a4b500bd5f84f5",
+      "git_blob_sha1": "759055fc3d87cf91140c7e078d9d43ad486f697b"
+    }
+  ],
+  "modules": [
+    {
+      "path": "tools/r02_p4/table_layout.py",
+      "commit": "9c0b814880037af5c6bd2f1089834275fc24045d",
+      "git_blob_sha1": "95fae8db42adaf71ccc8b73c79c93e6374e95deb"
+    },
+    {
+      "path": "tools/r02_p4/integrated_reader.py",
+      "commit": "8fa5c6a682c1c268249cdf149e708ad5660d5823",
+      "git_blob_sha1": "3eb60fc294dc4ce059e34c49ab29e036c1102537"
+    },
+    {
+      "path": "tools/r02_p4/integrated_fixtures.py",
+      "commit": "725a056bf4a0369463477ac34438f38006f7fb20",
+      "git_blob_sha1": "1e7748b1d754109a3b7ab7c4d6dcd381ebe14c98"
+    }
+  ],
+  "integrated_plan": {
+    "path": "fixtures/R02.P4.2/integrated-plan.json",
+    "commit": "bb8f6f41b1ee813dc4dca3c56699c0c9eb97fc5e"
+  },
+  "summary": {
+    "new_modules": 3,
+    "total_python_files": 17,
+    "table_layouts": 45,
+    "coded_index_families": 13,
+    "previous_cases": 28,
+    "new_cases": 3,
+    "total_planned_cases": 31,
+    "expected_accepts": 16,
+    "expected_rejects": 15,
+    "tests_executed": 0,
+    "materialized": 0,
+    "tools_approved": 0
+  },
+  "limitations": [
+    "Source preparation/readback only; no syntax checks, imports, generation or tests.",
+    "45 table layouts are candidate width descriptions, not semantic decoding or verified ECMA-335 conformance; only Assembly and AssemblyRef fields decoded.",
+    "Compressed #~ profile only; #- and unsupported flags/tables rejected; blob/key validation, framework evidence and signatures remain pending.",
+    "Integrated recipe uses header-backed metadata and no executable sections, not a loadable assembly; section-backed integrated positive control pending.",
+    "Native import reader limited to existing descriptor-name profile; integrated positive recipe has no imports.",
+    "No authenticated input allowlist, independently proven environmental containment, toolchain approval or independent oracle verification.",
+    "R02.P4 remains partial; execution blocked."
+  ],
+  "validation_execution_allowed": false,
+  "restrictions": {
+    "target_access": false,
+    "operational_authorization": false,
+    "functional_approval": false,
+    "NoApprovedPlayerMaps": true,
+    "G03": "PENDING",
+    "G04": "PENDING",
+    "G05": "PARTIAL",
+    "G06": "PENDING",
+    "B05": "NOT_APPROVED",
+    "B06": "NOT_APPROVED"
+  }
+}
