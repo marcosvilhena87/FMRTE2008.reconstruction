@@ -7,7 +7,7 @@ def identify(data, declared_size=None, declared_sha256=None):
         raise Rejected("BYTES_REQUIRED")
     if len(data) > LIMIT:
         raise Rejected("FIXTURE_SIZE_LIMIT")
-    if declared_size is not None and declared_size != len(data):
+    if declared_size is not None and (type(declared_size) is not int or declared_size != len(data)):
         raise Rejected("SIZE_MISMATCH")
     digest = hashlib.sha256(data).hexdigest()
     if declared_sha256 is not None and digest != declared_sha256:
