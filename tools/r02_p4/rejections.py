@@ -7,5 +7,6 @@ def observe(function,*args):
     except Rejected as exc:
         return {"outcome":"REJECT","reason":str(exc)}
     except (KeyError,TypeError,IndexError,UnicodeError,OverflowError,ValueError) as exc:
-        return {"outcome":"REJECT","reason":"MALFORMED_INPUT",
+        # Unexpected exceptions are not evidence of an expected rejection.
+        return {"outcome":"ERROR","reason":"UNEXPECTED_INPUT_OR_IMPLEMENTATION_ERROR",
                 "exception_type":type(exc).__name__}
